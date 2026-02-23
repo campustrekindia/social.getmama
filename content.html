@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Content Writer for Indian Brands | MAMA EMP-004</title>
+<meta name="description" content="MAMA's AI Content Writer publishes 365 SEO blog posts per year to your website — fully researched, India-specific, rank-ready. ₹14,999 once. No retainer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060608;--s1:#08080a;--s2:#0d0d0f;--b1:#16161a;--b2:#1e1e24;--b3:#28282f;
+  --ink:#eeeae3;--m1:#5c5a55;--m2:#9e9b94;--dim:#2e2e38;
+  --green:#b8f542;
+  --acc:#d4538a;--acb:rgba(212,83,138,.35);--acm:rgba(212,83,138,.08);--acd:rgba(212,83,138,.2);
+  --pink:#c4245a;--nav-h:60px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h)+16px)}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--b3);border-radius:2px}
+#pb{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--acc);z-index:9999;transition:width .1s}
+
+/* NAV */
+#nav{position:sticky;top:0;z-index:500;background:rgba(6,6,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1);height:var(--nav-h);display:flex;align-items:stretch}
+.nb{padding:0 28px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--b1);gap:2px;min-width:120px}
+.nb-n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--green);line-height:1}
+.nb-s{font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--dim)}
+.nl{display:flex;flex:1;align-items:stretch}
+.nl a{display:flex;align-items:center;padding:0 20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--m1);transition:color .2s;border-bottom:2px solid transparent}
+.nl a:hover{color:var(--ink)}.nl a.here{color:var(--acc);border-bottom-color:var(--acc)}
+.n-cta{margin-left:auto;padding:0 24px;display:flex;align-items:center;border-left:1px solid var(--b1)}
+.n-cta a{background:var(--acc);color:#fff;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:9px 20px;transition:opacity .2s;white-space:nowrap}.n-cta a:hover{opacity:.85}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - var(--nav-h));position:relative;overflow:hidden;border-bottom:1px solid var(--b1)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 65% 80% at 100% 50%,rgba(212,83,138,.07),transparent 65%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px),repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px);pointer-events:none}
+.hero-left{padding:80px 60px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1;border-right:1px solid var(--b1)}
+.hero-right{padding:60px 50px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.h-emp{display:inline-flex;align-items:center;gap:10px;margin-bottom:28px}
+.h-dot{width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.h-badge{font-size:8px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 14px}
+.h-num{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(30px,3.8vw,54px);line-height:1.06;color:var(--ink);margin-bottom:22px;letter-spacing:-.4px}
+h1 em{font-style:italic;color:var(--acc)}
+.hero-sub{font-size:15px;color:var(--m2);line-height:1.85;margin-bottom:40px;max-width:440px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.btn-p{background:var(--acc);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 28px;transition:opacity .2s;display:inline-block}.btn-p:hover{opacity:.85}
+.btn-g{border:1px solid var(--acb);color:var(--acc);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 24px;transition:all .2s;display:inline-block}.btn-g:hover{background:var(--acm)}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap}
+.hm-n{font-family:'DM Serif Display',serif;font-size:26px;color:var(--acc)}
+.hm-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* BLOG PREVIEW WIDGET */
+.blog-widget{width:100%;max-width:380px}
+.bw-card{background:var(--s2);border:1px solid var(--b2);overflow:hidden}
+.bw-top{padding:12px 16px;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:8px}
+.bw-indicator{display:flex;align-items:center;gap:5px;font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--acc)}
+.bw-indicator::before{content:'';width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 1.8s infinite}
+.bw-count{margin-left:auto;font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);border:1px solid var(--b2);padding:2px 8px}
+.bw-post{padding:20px 18px;border-bottom:1px solid var(--b1)}
+.bw-cat{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.bw-title{font-family:'DM Serif Display',serif;font-size:16px;color:var(--ink);line-height:1.4;margin-bottom:12px}
+.bw-excerpt{font-size:11px;color:var(--m2);line-height:1.7;margin-bottom:14px}
+.bw-meta{display:flex;align-items:center;gap:10px}
+.bw-tag{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:3px 8px;border:1px solid var(--b2);color:var(--dim)}
+.bw-tag.ai{border-color:var(--acb);color:var(--acc);background:var(--acm)}
+.bw-seo{display:flex;align-items:center;gap:4px;font-size:9px;color:var(--m2);margin-left:auto}
+.bw-seo-bar{width:36px;height:3px;background:var(--b1);border-radius:2px;overflow:hidden}
+.bw-seo-fill{height:100%;width:88%;background:var(--acc);border-radius:2px}
+.bw-queue{padding:8px 0}
+.bw-q-row{display:flex;align-items:center;gap:10px;padding:7px 18px;border-bottom:1px solid var(--b1)}
+.bw-q-row:last-child{border-bottom:none}
+.bw-q-num{font-size:8px;font-weight:700;color:var(--dim);width:20px;text-align:right;flex-shrink:0}
+.bw-q-title{font-size:10px;color:var(--ink);flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bw-q-words{font-size:8px;color:var(--dim);flex-shrink:0}
+.bw-footer{padding:10px 18px;background:rgba(212,83,138,.04);border-top:1px solid var(--b1);font-size:9px;color:var(--dim);display:flex;justify-content:space-between;align-items:center}
+.bw-footer span{color:var(--acc);font-weight:700}
+
+/* TICKER */
+.ticker{border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);height:40px;overflow:hidden;position:relative}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;width:80px;height:100%;z-index:2}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
+.ticker-inner{display:flex;align-items:center;height:100%;animation:tick 32s linear infinite}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.tick-item{display:flex;align-items:center;gap:10px;padding:0 28px;white-space:nowrap;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+.tick-dot{width:3px;height:3px;background:var(--acc);border-radius:50%;flex-shrink:0}
+.tick-item span{color:var(--acc)}
+
+/* SECTIONS */
+.section{padding:80px 60px;border-bottom:1px solid var(--b1)}
+.section.dark{background:var(--s1)}
+.section-label{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.section-h{font-family:'DM Serif Display',serif;font-size:clamp(24px,3vw,40px);color:var(--ink);margin-bottom:16px;line-height:1.15;letter-spacing:-.3px}
+.section-sub{font-size:14px;color:var(--m2);max-width:520px;line-height:1.85}
+.section-header{margin-bottom:52px}
+
+/* CONTENT TYPES GRID */
+.types-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.type-card{background:var(--bg);padding:36px 28px;transition:background .2s}
+.type-card:hover{background:var(--s1)}
+.tc-icon{font-size:28px;margin-bottom:18px}
+.tc-name{font-size:8px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.tc-title{font-family:'DM Serif Display',serif;font-size:17px;color:var(--ink);margin-bottom:12px;line-height:1.3}
+.tc-desc{font-size:12px;color:var(--m2);line-height:1.8}
+.tc-spec{margin-top:16px;display:flex;flex-direction:column;gap:6px}
+.tc-spec-item{display:flex;align-items:flex-start;gap:8px;font-size:11px;color:var(--m2)}
+.tc-spec-item::before{content:'→';color:var(--acc);font-size:10px;flex-shrink:0;margin-top:2px}
+
+/* SEO PROCESS */
+.seo-steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.seo-step{background:var(--bg);padding:36px 32px;position:relative;overflow:hidden;transition:background .2s}
+.seo-step:hover{background:var(--s1)}
+.ss-num{position:absolute;top:16px;right:20px;font-family:'DM Serif Display',serif;font-size:64px;color:var(--b2);line-height:1;transition:color .3s}
+.seo-step:hover .ss-num{color:var(--b3)}
+.ss-label{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.ss-title{font-family:'DM Serif Display',serif;font-size:20px;color:var(--ink);margin-bottom:14px;position:relative;z-index:1}
+.ss-desc{font-size:13px;color:var(--m2);line-height:1.8;position:relative;z-index:1;max-width:340px}
+
+/* SAMPLE ARTICLE LAYOUT */
+.sample-block{border:1px solid var(--b2);background:var(--s2);overflow:hidden}
+.sb-header{padding:20px 28px;border-bottom:1px solid var(--b1);display:flex;align-items:flex-start;gap:16px}
+.sb-cat{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.sb-h{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);line-height:1.3;margin-bottom:10px}
+.sb-meta{display:flex;gap:12px;flex-wrap:wrap}
+.sb-meta-item{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);padding:3px 10px;border:1px solid var(--b2)}
+.sb-meta-item.green{color:var(--acc);border-color:var(--acb);background:var(--acm)}
+.sb-body{padding:28px;display:grid;grid-template-columns:1fr 260px;gap:32px}
+.sb-content p{font-size:13px;color:var(--m2);line-height:1.9;margin-bottom:16px}
+.sb-content h3{font-family:'DM Serif Display',serif;font-size:17px;color:var(--ink);margin-bottom:10px;margin-top:20px}
+.sb-sidebar{display:flex;flex-direction:column;gap:14px}
+.sb-seo-card{background:var(--s1);border:1px solid var(--b1);padding:16px}
+.sb-seo-title{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.sb-seo-item{display:flex;align-items:center;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--b1);font-size:11px}
+.sb-seo-item:last-child{border-bottom:none}
+.sb-seo-item label{color:var(--m2)}
+.sb-seo-item .val{font-weight:600}
+.sb-seo-item .val.good{color:var(--acc)}
+.sb-seo-item .val.ok{color:#f0a830}
+
+/* WORKFLOW */
+.workflow{border:1px solid var(--b1)}
+.wf-row{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--b1)}
+.wf-row:last-child{border-bottom:none}
+.wf-num-col{padding:32px 0;display:flex;flex-direction:column;align-items:center;border-right:1px solid var(--b1)}
+.wf-n{font-family:'DM Serif Display',serif;font-size:32px;color:var(--b3);line-height:1;transition:color .3s}
+.wf-row:hover .wf-n{color:var(--acc)}
+.wf-vline{flex:1;width:1px;background:var(--b2);margin-top:10px}
+.wf-row:last-child .wf-vline{display:none}
+.wf-content{padding:32px 40px}
+.wf-tag{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.wf-title{font-family:'DM Serif Display',serif;font-size:20px;color:var(--ink);margin-bottom:10px}
+.wf-desc{font-size:13px;color:var(--m2);line-height:1.8;max-width:600px}
+.wf-chips{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.wf-chip{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border:1px solid var(--b2);color:var(--dim)}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.stat-card{background:var(--bg);padding:40px 32px;text-align:center;transition:background .2s}
+.stat-card:hover{background:var(--s1)}
+.sc-n{font-family:'DM Serif Display',serif;font-size:52px;color:var(--acc);line-height:1;margin-bottom:8px}
+.sc-l{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);line-height:1.5}
+
+/* COMPARISON TABLE */
+.comp-table{width:100%;border-collapse:collapse;border:1px solid var(--b1)}
+.comp-table th{padding:14px 20px;font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);background:var(--s2);border-bottom:1px solid var(--b2);text-align:left}
+.comp-table th.acc{color:var(--acc)}
+.comp-table td{padding:16px 20px;border-bottom:1px solid var(--b1);font-size:13px;color:var(--m2);vertical-align:top}
+.comp-table tr:last-child td{border-bottom:none}
+.comp-table tr:hover td{background:rgba(255,255,255,.015)}
+.comp-table td:first-child{color:var(--ink);font-weight:500;font-size:12px}
+.td-bad{color:#e05a5a}.td-good{color:var(--acc);font-weight:600}
+.comp-table td.acc-col{background:rgba(212,83,138,.04)}
+
+/* TESTIMONIAL */
+.testimonial-block{border:1px solid var(--acb);background:var(--acm);padding:52px 60px;position:relative;overflow:hidden}
+.tb-quote{font-family:'DM Serif Display',serif;font-size:clamp(16px,2.2vw,24px);color:var(--ink);line-height:1.6;margin-bottom:28px;font-style:italic;position:relative;z-index:1}
+.tb-quote::before{content:'\201C';font-size:120px;color:rgba(212,83,138,.08);position:absolute;top:-20px;left:-10px;line-height:1;font-style:normal;z-index:0;font-family:'DM Serif Display',serif}
+.tb-author{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+.tb-avatar{width:48px;height:48px;background:var(--acd);border:1px solid var(--acb);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--acc)}
+.tb-name{font-size:13px;font-weight:600;color:var(--ink)}
+.tb-role{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.tb-result{margin-left:auto;text-align:right}
+.tb-r-n{font-family:'DM Serif Display',serif;font-size:36px;color:var(--acc)}
+.tb-r-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* FAQ */
+.faq-list{border:1px solid var(--b1)}
+.faq-item{border-bottom:1px solid var(--b1)}.faq-item:last-child{border-bottom:none}
+.faq-q{padding:20px 24px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;transition:background .15s;line-height:1.5}
+.faq-q:hover{background:var(--s1)}.faq-q span{color:var(--acc);font-size:20px;font-weight:300;flex-shrink:0;line-height:1}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 24px}
+.faq-item.open .faq-a{max-height:500px;padding:0 24px 20px}
+.faq-a p{font-size:13px;color:var(--m2);line-height:1.85;margin:0}
+
+/* PRICING */
+.pricing-section{padding:100px 60px;text-align:center;position:relative;overflow:hidden}
+.pricing-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(212,83,138,.05),transparent 70%);pointer-events:none}
+.ps-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 16px;margin-bottom:24px}
+.ps-h{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,52px);color:var(--ink);margin-bottom:16px;letter-spacing:-.5px}
+.ps-sub{font-size:14px;color:var(--m2);max-width:480px;margin:0 auto 44px;line-height:1.85}
+.price-card{display:inline-block;background:var(--s1);border:1px solid var(--acb);padding:52px 64px;text-align:center;position:relative;z-index:1}
+.pc-dept{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.pc-price{font-family:'DM Serif Display',serif;font-size:72px;color:var(--ink);line-height:1;margin-bottom:6px}
+.pc-period{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:32px}
+.pc-features-list{list-style:none;text-align:left;margin-bottom:36px;display:flex;flex-direction:column}
+.pc-features-list li{padding:10px 0;border-bottom:1px solid var(--b1);font-size:13px;color:var(--m2);display:flex;align-items:flex-start;gap:10px;line-height:1.6}
+.pc-features-list li:last-child{border-bottom:none}
+.pc-features-list li::before{content:'✓';color:var(--acc);font-weight:700;flex-shrink:0;margin-top:1px}
+.pc-cta{background:var(--acc);color:#fff;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px 40px;display:block;transition:opacity .2s}.pc-cta:hover{opacity:.85}
+.pc-note{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:16px}
+.also-bundle{margin-top:28px;padding:20px 24px;border:1px solid var(--b2);display:inline-flex;align-items:center;gap:16px;background:var(--s2)}
+.ab-text{font-size:12px;color:var(--m2)}.ab-text strong{color:var(--ink)}
+.ab-link{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);white-space:nowrap}
+
+footer{padding:52px 60px;border-top:1px solid var(--b1);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px}
+.fl-brand{font-family:'DM Serif Display',serif;font-size:24px;color:var(--green)}
+.fl-sub{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.fl-links{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 40px}
+.fl-links a{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);transition:color .2s}.fl-links a:hover{color:var(--green)}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:auto}.hero-right{display:none}.hero-left{padding:60px 30px}
+  .section{padding:60px 24px}.types-grid{grid-template-columns:1fr}.seo-steps{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}.pricing-section{padding:60px 24px}
+  .price-card{padding:36px 28px;width:100%}.footer{padding:36px 24px;flex-direction:column}
+  .fl-links{grid-template-columns:1fr}.testimonial-block{padding:36px 28px}.tb-result{display:none}
+  .sb-body{grid-template-columns:1fr}.sb-sidebar{display:none}
+}
+
+/* ── DEPLOY FORM ── */
+.df-trigger{position:relative;overflow:hidden;cursor:pointer;transition:opacity .2s}
+.df-trigger:hover{opacity:.85}
+.df-trigger::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.07);opacity:0;transition:opacity .2s}
+.df-trigger:hover::after{opacity:1}
+
+.deploy-form-wrap{max-height:0;overflow:hidden;transition:max-height .7s cubic-bezier(.16,1,.3,1),opacity .4s ease;opacity:0;margin-top:0}
+.deploy-form-wrap.open{max-height:900px;opacity:1;margin-top:24px}
+
+.deploy-form{background:var(--s1);border:1px solid var(--acb);padding:40px;position:relative;text-align:left;max-width:520px;margin:0 auto}
+.deploy-form::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--acc)}
+
+.df-header{margin-bottom:28px}
+.df-header-tag{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.df-header-title{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);line-height:1.3}
+
+.df-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.df-field{position:relative;grid-column:auto}
+.df-field.full{grid-column:1/-1}
+.df-field label{display:block;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:6px;transition:color .2s}
+.df-field:focus-within label{color:var(--acc)}
+.df-field input,.df-field select,.df-field textarea{
+  width:100%;background:var(--bg);border:1px solid var(--b3);color:var(--ink);
+  font-family:'DM Sans',sans-serif;font-size:13px;padding:12px 14px;
+  outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none
+}
+.df-field input::placeholder,.df-field textarea::placeholder{color:var(--m1)}
+.df-field input:focus,.df-field select:focus,.df-field textarea:focus{
+  border-color:var(--acc);box-shadow:0 0 0 3px var(--acm)
+}
+.df-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235c5a55'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer}
+.df-field select option{background:var(--s2)}
+
+.df-submit{width:100%;background:var(--acc);color:#fff;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px;border:none;cursor:pointer;margin-top:6px;position:relative;overflow:hidden;transition:opacity .2s}
+.df-submit:hover{opacity:.85}
+.df-submit .btn-text{transition:opacity .3s,transform .3s;display:block}
+.df-submit .btn-loader{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.df-submit.loading .btn-text{opacity:0;transform:translateY(-8px)}
+.df-submit.loading .btn-loader{opacity:1}
+.df-loader-dot{width:6px;height:6px;border-radius:50%;background:#fff;margin:0 3px;animation:df-bounce .6s ease-in-out infinite}
+.df-loader-dot:nth-child(2){animation-delay:.1s}
+.df-loader-dot:nth-child(3){animation-delay:.2s}
+@keyframes df-bounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+
+.df-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:32px 0}
+.df-success-icon{width:48px;height:48px;border-radius:50%;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:16px;animation:df-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes df-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.df-success-title{font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:8px}
+.df-success-sub{font-size:13px;color:var(--m2)}
+
+.df-note{font-size:10px;color:var(--dim);text-align:center;margin-top:16px;letter-spacing:.5px}
+
+/* Scan-line animation on open */
+@keyframes df-scan{0%{background-position:0 -100%}100%{background-position:0 200%}}
+.deploy-form-wrap.open .deploy-form::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to bottom,transparent 40%,rgba(var(--acc-rgb),.04) 50%,transparent 60%);
+  background-size:100% 200%;animation:df-scan 2s ease-out 1;
+}
+
+
+/* ── MOBILE NAV ── */
+.nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 20px;cursor:pointer;border-left:1px solid var(--b1);height:100%;background:none;border-top:none;border-right:none;border-bottom:none;margin-left:auto}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav-drawer{display:none;flex-direction:column;background:rgba(6,6,8,.98);border-bottom:1px solid var(--b1);padding:0;max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);position:sticky;top:var(--nav-h);z-index:499}
+.mobile-nav-drawer.open{max-height:400px}
+.mobile-nav-drawer a{display:flex;align-items:center;padding:14px 24px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m2);border-bottom:1px solid var(--b1);transition:color .2s,background .2s}
+.mobile-nav-drawer a:hover,.mobile-nav-drawer a.here{color:var(--ink);background:var(--s1)}
+.mobile-nav-drawer a:last-child{border-bottom:none;background:var(--acc);color:#fff;justify-content:center}
+@media(max-width:768px){
+  .nl,.n-cta{display:none!important}
+  .nav-hamburger{display:flex}
+  .mobile-nav-drawer{display:flex}
+  .nb{min-width:unset}
+}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr!important;min-height:unset!important}
+  .hero-left{padding:48px 24px!important;border-right:none!important;border-bottom:1px solid var(--b1)}
+  .hero-right{padding:32px 24px!important}
+  .hm-grid{grid-template-columns:1fr 1fr!important}
+  section,.section{padding:60px 20px!important}
+  .feat-grid,.steps-grid,.stat-grid,.how-grid,.case-grid{grid-template-columns:1fr!important}
+  .feat-card,.step-card,.stat-card,.case-card{width:100%!important}
+  .compare-grid,.tb-grid,.wf-grid{grid-template-columns:1fr!important}
+  .df-grid{grid-template-columns:1fr!important}
+  .deploy-form{padding:24px!important}
+  .also-bundle{flex-direction:column!important;gap:12px!important;text-align:center}
+  .pricing-section{padding:60px 20px!important}
+  .price-card{padding:28px 20px!important;width:100%!important}
+  h1,.ps-h{font-size:clamp(28px,8vw,48px)!important}
+  .h1-big{font-size:clamp(30px,9vw,52px)!important}
+  .tick-wrap{display:none}
+  .n-cta{display:none!important}
+  footer{padding:32px 20px!important;flex-direction:column!important;gap:20px!important}
+  .fl-links{grid-template-columns:1fr 1fr!important;gap:12px!important}
+}
+@media(max-width:480px){
+  .hm-grid{grid-template-columns:1fr!important}
+  .cta-btns{flex-direction:column!important}
+  .hero-ctas{flex-direction:column!important;align-items:stretch!important}
+  .hero-ctas a{text-align:center!important}
+}
+
+/* ── Hamburger drawer fix: always flex, hidden via max-height ── */
+@media(max-width:768px){
+  .mobile-nav-drawer{display:flex!important;pointer-events:none}
+  .mobile-nav-drawer.open{pointer-events:auto}
+  .blog-mobile-drawer{display:flex!important;pointer-events:none}
+  .blog-mobile-drawer.open{pointer-events:auto}
+}
+</style>
+</head>
+<body>
+<div id="pb"></div>
+<nav id="nav">
+  <a href="index.html" class="nb"><span class="nb-n">MAMA</span><span class="nb-s">AI Department</span></a>
+  <div class="nl">
+    <a href="index.html">Home</a>
+    <a href="social.html">Social</a>
+    <a href="ads.html">Ads</a>
+    <a href="accounts.html">Accounts</a>
+    <a href="content.html" class="here">Content</a>
+    <a href="blog.html">Blog</a>
+    <a href="#pricing">Contact</a>
+  </div>
+  <div class="n-cta"><a href="#pricing">Deploy · ₹14,999 →</a></div>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <a href="index.html">Home</a>
+  <a href="social.html">Social</a>
+  <a href="ads.html">Ads</a>
+  <a href="accounts.html">Accounts</a>
+  <a href="content.html" class="here">Content</a>
+  <a href="blog.html">Blog</a>
+  <a href="#pricing">Contact</a>
+  <a href="#pricing">Deploy · ₹14,999 →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div><div class="hero-grid"></div>
+  <div class="hero-left">
+    <div class="h-emp">
+      <div class="h-dot"></div>
+      <span class="h-badge">EMP-004 · Active</span>
+      <span class="h-num">Content Writer</span>
+    </div>
+    <h1>365 SEO Blog Posts.<br><em>Zero Writers.</em></h1>
+    <p class="hero-sub">MAMA's AI Content Writer researches, writes, and publishes one fully optimised blog post to your website every single day of the year — India-specific, long-form, rank-ready. Your domain authority compounds while you run your business.</p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn-p">Deploy Content Writer · ₹14,999 →</a>
+      <a href="#sample" class="btn-g">See a Sample Article</a>
+    </div>
+    <div class="hero-meta">
+      <div><span class="hm-n">365</span><div class="hm-l">Articles / Year</div></div>
+      <div><span class="hm-n">1,400+</span><div class="hm-l">Words Each</div></div>
+      <div><span class="hm-n">India</span><div class="hm-l">Context-Specific</div></div>
+      <div><span class="hm-n">₹0</span><div class="hm-l">Monthly Fee</div></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="blog-widget">
+      <div class="bw-card">
+        <div class="bw-top">
+          <span class="bw-indicator">Publishing Now</span>
+          <span class="bw-count">Day 47 of 365</span>
+        </div>
+        <div class="bw-post">
+          <div class="bw-cat">Skincare · SEO Article</div>
+          <div class="bw-title">Best Face Wash for Oily Skin in India: 2025 Guide (Dermatologist-Backed)</div>
+          <div class="bw-excerpt">With India's humid climate affecting 68% of urban professionals, choosing the right face wash goes beyond personal preference — it's a skincare necessity. This guide covers the 9 most-recommended options across ₹150–₹800 price points...</div>
+          <div class="bw-meta">
+            <span class="bw-tag ai">AI Written</span>
+            <span class="bw-tag">1,640 words</span>
+            <span class="bw-tag">8 min read</span>
+            <div class="bw-seo">SEO <div class="bw-seo-bar"><div class="bw-seo-fill"></div></div> 88</div>
+          </div>
+        </div>
+        <div class="bw-queue">
+          <div class="bw-q-row"><span class="bw-q-num">+1</span><span class="bw-q-title">How to Build a CTM Skincare Routine for Indian Summers</span><span class="bw-q-words">1,520w</span></div>
+          <div class="bw-q-row"><span class="bw-q-num">+2</span><span class="bw-q-title">Niacinamide vs Vitamin C: Which Works for Dark Spots?</span><span class="bw-q-words">1,780w</span></div>
+          <div class="bw-q-row"><span class="bw-q-num">+3</span><span class="bw-q-title">Ayurvedic Face Oils for Dry Skin: Honest Review 2025</span><span class="bw-q-words">1,460w</span></div>
+        </div>
+        <div class="bw-footer">
+          <span>Next post scheduled</span><span>Tomorrow · 7:00 AM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="tick-item"><span class="tick-dot"></span>1 article per day · <span>1,400+ words</span> · fully researched</span>
+    <span class="tick-item"><span class="tick-dot"></span>Keyword targeting — primary + 4–6 LSI keywords per post</span>
+    <span class="tick-item"><span class="tick-dot"></span>India-specific examples, pricing, brands, and context</span>
+    <span class="tick-item"><span class="tick-dot"></span>Meta title · meta description · alt tags · internal links</span>
+    <span class="tick-item"><span class="tick-dot"></span>Published directly to your WordPress or Webflow site</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>365 posts × ₹300</span> avg freelancer cost = ₹1.09L saved per year</span>
+    <span class="tick-item"><span class="tick-dot"></span>1 article per day · <span>1,400+ words</span> · fully researched</span>
+    <span class="tick-item"><span class="tick-dot"></span>Keyword targeting — primary + 4–6 LSI keywords per post</span>
+    <span class="tick-item"><span class="tick-dot"></span>India-specific examples, pricing, brands, and context</span>
+    <span class="tick-item"><span class="tick-dot"></span>Meta title · meta description · alt tags · internal links</span>
+    <span class="tick-item"><span class="tick-dot"></span>Published directly to your WordPress or Webflow site</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>365 posts × ₹300</span> avg freelancer cost = ₹1.09L saved per year</span>
+  </div>
+</div>
+
+<!-- CONTENT TYPES -->
+<section class="section" id="types">
+  <div class="section-header">
+    <div class="section-label">Content Output</div>
+    <h2 class="section-h">Every Type of Content Your<br>Brand Needs to Rank & Convert</h2>
+    <p class="section-sub">MAMA's Content Writer publishes across the full content spectrum — from top-of-funnel SEO articles to bottom-of-funnel buyer's guides — calibrated to your niche and your customers' search intent.</p>
+  </div>
+  <div class="types-grid">
+    <div class="type-card">
+      <div class="tc-icon">📖</div>
+      <div class="tc-name">SEO Articles</div>
+      <div class="tc-title">Long-Form Rankings That Compound Over Time</div>
+      <div class="tc-desc">Keyword-targeted articles of 1,400–2,500 words covering topics your buyers are actively searching. India-specific context, local pricing references, and brand-aware positioning throughout.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">Primary + 4–6 LSI keyword targeting</div>
+        <div class="tc-spec-item">E-E-A-T optimised structure</div>
+        <div class="tc-spec-item">Internal linking to product/service pages</div>
+        <div class="tc-spec-item">Schema markup (Article, FAQ, HowTo)</div>
+      </div>
+    </div>
+    <div class="type-card">
+      <div class="tc-icon">🔍</div>
+      <div class="tc-name">Buyer's Guides</div>
+      <div class="tc-title">High-Intent Content That Converts Readers to Buyers</div>
+      <div class="tc-desc">Comprehensive comparison guides, "best of" roundups, and product-category explainers targeting high-intent search queries. These posts rank for commercial-intent keywords and drive direct conversion traffic.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">India-specific product comparisons</div>
+        <div class="tc-spec-item">Price points in rupees throughout</div>
+        <div class="tc-spec-item">CTA placement calibrated for conversion</div>
+        <div class="tc-spec-item">Structured for featured snippet targeting</div>
+      </div>
+    </div>
+    <div class="type-card">
+      <div class="tc-icon">❓</div>
+      <div class="tc-name">FAQ Content</div>
+      <div class="tc-title">Voice Search & Featured Snippet Optimisation</div>
+      <div class="tc-desc">Question-and-answer format content targeting "People Also Ask" boxes and voice search queries. Each piece covers a cluster of related questions your buyers ask before making purchase decisions.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">FAQ Schema markup included</div>
+        <div class="tc-spec-item">People Also Ask targeting</div>
+        <div class="tc-spec-item">Voice search optimised phrasing</div>
+        <div class="tc-spec-item">Concise answers within 40–55 words per question</div>
+      </div>
+    </div>
+    <div class="type-card">
+      <div class="tc-icon">🏙️</div>
+      <div class="tc-name">Local SEO Content</div>
+      <div class="tc-title">City & Region-Specific Pages That Rank Locally</div>
+      <div class="tc-desc">Location-specific content targeting search queries from your key markets. Whether you operate in one city or 30, MAMA generates locally relevant, keyword-targeted pages that pull in regional search traffic.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">City-specific keyword variations</div>
+        <div class="tc-spec-item">Local business context and references</div>
+        <div class="tc-spec-item">Google Business Profile alignment</div>
+        <div class="tc-spec-item">Pincodes, areas, and landmark references</div>
+      </div>
+    </div>
+    <div class="type-card">
+      <div class="tc-icon">⚙️</div>
+      <div class="tc-name">How-To Guides</div>
+      <div class="tc-title">Tutorial Content That Builds Category Authority</div>
+      <div class="tc-desc">Step-by-step instructional content targeted at mid-funnel readers who are educating themselves before buying. Positions your brand as the authoritative voice in your category — not just a retailer.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">HowTo Schema markup included</div>
+        <div class="tc-spec-item">Clear numbered steps for featured snippets</div>
+        <div class="tc-spec-item">Tool and product recommendations with links</div>
+        <div class="tc-spec-item">Visual placeholder briefs for images/graphics</div>
+      </div>
+    </div>
+    <div class="type-card">
+      <div class="tc-icon">📰</div>
+      <div class="tc-name">Industry News & Trends</div>
+      <div class="tc-title">Topical Authority Through Consistent Coverage</div>
+      <div class="tc-desc">Regular commentary and summaries of industry developments, regulatory changes, and market trends relevant to your niche in India. Keeps your site topically active and signals to Google that your domain is a living, authoritative resource.</div>
+      <div class="tc-spec">
+        <div class="tc-spec-item">India-specific regulatory & market focus</div>
+        <div class="tc-spec-item">SEBI, RBI, FSSAI, MCI updates where relevant</div>
+        <div class="tc-spec-item">Brand commentary and analysis included</div>
+        <div class="tc-spec-item">Social sharing optimised format</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SEO PROCESS -->
+<section class="section dark">
+  <div class="section-header">
+    <div class="section-label">The SEO Methodology</div>
+    <h2 class="section-h">How Every Article Is Built<br>to Rank, Not Just Exist</h2>
+    <p class="section-sub">Content that doesn't rank is just digital noise. MAMA's Content Writer applies a structured SEO methodology to every single article — before the first word is written.</p>
+  </div>
+  <div class="seo-steps">
+    <div class="seo-step">
+      <span class="ss-num">01</span>
+      <div class="ss-label">Keyword Research</div>
+      <div class="ss-title">India-Specific Search Intent Analysis</div>
+      <p class="ss-desc">Every article begins with keyword research targeting search queries with demonstrated Indian search volume. Primary keyword selection is based on keyword difficulty relative to your domain authority, monthly search volume, and buyer intent. Low-competition, high-intent queries are prioritised over high-competition vanity keywords.</p>
+    </div>
+    <div class="seo-step">
+      <span class="ss-num">02</span>
+      <div class="ss-label">Competitor Analysis</div>
+      <div class="ss-title">Beat the Current #1 Result on Every Topic</div>
+      <p class="ss-desc">Before writing, MAMA analyses the top 5 ranking articles for the target keyword — identifying structural weaknesses, gaps in depth, missing questions, and opportunities to be more comprehensive. Every MAMA article is designed to be more useful and more complete than what currently ranks, not just similar to it.</p>
+    </div>
+    <div class="seo-step">
+      <span class="ss-num">03</span>
+      <div class="ss-label">Article Structure</div>
+      <div class="ss-title">E-E-A-T Architecture Built for Humans and Crawlers</div>
+      <p class="ss-desc">Article structure follows Google's E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness) framework — first-person experiential framing, expert citations where relevant, clear heading hierarchy, and factual claims that are traceable. The AI writes for readers; the structure is designed for crawlers.</p>
+    </div>
+    <div class="seo-step">
+      <span class="ss-num">04</span>
+      <div class="ss-label">Technical SEO</div>
+      <div class="ss-title">Every Metadata Field Filled. Every Time.</div>
+      <p class="ss-desc">Meta title (55–60 characters, primary keyword in first half), meta description (145–160 characters, compelling, includes call to action), slug (clean, keyword-first), alt text for all image placeholders, internal link suggestions for your existing content, and Schema markup (Article, FAQ, or HowTo as appropriate). Nothing left blank, nothing left to your developer.</p>
+    </div>
+  </div>
+</section>
+
+<!-- SAMPLE ARTICLE -->
+<section class="section" id="sample">
+  <div class="section-header">
+    <div class="section-label">Sample Output</div>
+    <h2 class="section-h">This Is What a MAMA Article<br>Looks Like Before Publishing</h2>
+    <p class="section-sub">Every element — from headline to schema — is produced automatically as part of each article's generation cycle.</p>
+  </div>
+  <div class="sample-block">
+    <div class="sb-header">
+      <div style="flex:1">
+        <div class="sb-cat">Skincare · How-To Guide</div>
+        <div class="sb-h">How to Build a Morning Skincare Routine for Oily Skin in India (2025)</div>
+        <div class="sb-meta">
+          <span class="sb-meta-item green">Primary KW: morning skincare routine oily skin India</span>
+          <span class="sb-meta-item">KD: 32</span>
+          <span class="sb-meta-item">Vol: 4,400/mo</span>
+          <span class="sb-meta-item">1,680 words</span>
+          <span class="sb-meta-item">HowTo Schema</span>
+        </div>
+      </div>
+    </div>
+    <div class="sb-body">
+      <div class="sb-content">
+        <p>India's humid climate presents a specific challenge for oily skin types — most global skincare routines are built for temperate weather and don't account for 80–90% humidity levels that characterise Chennai, Mumbai, and Kolkata summers. This guide is built specifically for Indian conditions.</p>
+        <h3>Step 1: Cleanser — The Foundation of Everything</h3>
+        <p>For oily skin in India, your morning cleanser should be your most considered product. A gel-based or foaming cleanser with salicylic acid (0.5–2%) removes overnight sebum without over-stripping your skin barrier. Avoid surfactant-heavy cleansers at this price point — the short-term oil reduction comes at the cost of reactive sebum overproduction...</p>
+        <p style="color:var(--b3);font-style:italic;font-size:12px">[ Article continues for 1,680 words... ]</p>
+        <h3>Step 4: SPF — Non-Negotiable in Indian Conditions</h3>
+        <p>India's UV index routinely hits 10–11 in summer months (extreme on the WHO scale). SPF 50 PA+++ is the minimum for daily protection in Indian cities. Mineral-based formulas (zinc oxide, titanium dioxide) are preferred for oily skin as they double as a mattifying base...</p>
+      </div>
+      <div class="sb-sidebar">
+        <div class="sb-seo-card">
+          <div class="sb-seo-title">SEO Checklist</div>
+          <div class="sb-seo-item"><label>Primary KW density</label><span class="val good">1.8%</span></div>
+          <div class="sb-seo-item"><label>Meta title chars</label><span class="val good">58 ✓</span></div>
+          <div class="sb-seo-item"><label>Meta desc chars</label><span class="val good">152 ✓</span></div>
+          <div class="sb-seo-item"><label>H2 headings</label><span class="val good">7 ✓</span></div>
+          <div class="sb-seo-item"><label>Internal links</label><span class="val good">3 ✓</span></div>
+          <div class="sb-seo-item"><label>Schema markup</label><span class="val good">HowTo ✓</span></div>
+          <div class="sb-seo-item"><label>Image alt texts</label><span class="val ok">4 briefs</span></div>
+          <div class="sb-seo-item"><label>Reading level</label><span class="val good">Grade 8 ✓</span></div>
+        </div>
+        <div class="sb-seo-card" style="background:var(--acm);border-color:var(--acb)">
+          <div class="sb-seo-title" style="color:var(--acc)">Target Query</div>
+          <div style="font-size:12px;color:var(--m2);line-height:1.7">Ranking position goal: Top 5 for<br><strong style="color:var(--acc)">"morning skincare routine oily skin India"</strong><br><br>4,400 monthly searches · KD 32</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section dark" id="workflow">
+  <div class="section-header">
+    <div class="section-label">Deployment to Daily Automation</div>
+    <h2 class="section-h">From Onboarding to Your First<br>Published Article in 72 Hours</h2>
+  </div>
+  <div class="workflow">
+    <div class="wf-row">
+      <div class="wf-num-col"><span class="wf-n">01</span><div class="wf-vline"></div></div>
+      <div class="wf-content">
+        <div class="wf-tag">Day 1 — Strategy Setup</div>
+        <div class="wf-title">Content Strategy Built Around Your Domain</div>
+        <p class="wf-desc">You share your niche, product categories, target audience, and up to 10 seed keywords you know matter to your business. MAMA's team builds a full 365-post content calendar — topic clusters organised around your primary service or product categories, mapped to keyword difficulty and search volume. You approve the first 30 topics before automation begins.</p>
+        <div class="wf-chips"><span class="wf-chip">Niche Analysis</span><span class="wf-chip">Keyword Research</span><span class="wf-chip">365-Post Calendar</span><span class="wf-chip">Topic Approval</span></div>
+      </div>
+    </div>
+    <div class="wf-row">
+      <div class="wf-num-col"><span class="wf-n">02</span><div class="wf-vline"></div></div>
+      <div class="wf-content">
+        <div class="wf-tag">Day 2 — CMS Integration</div>
+        <div class="wf-title">Connected to Your WordPress or Webflow Site</div>
+        <p class="wf-desc">MAMA connects to your CMS via API — WordPress (REST API), Webflow, Wix, Squarespace, or direct HTML. Articles are published in Draft or Published status based on your preference. Category taxonomy, tags, featured image placeholders, and author attribution are all configured during this step.</p>
+        <div class="wf-chips"><span class="wf-chip">WordPress</span><span class="wf-chip">Webflow</span><span class="wf-chip">Wix</span><span class="wf-chip">Squarespace</span><span class="wf-chip">Custom CMS</span></div>
+      </div>
+    </div>
+    <div class="wf-row">
+      <div class="wf-num-col"><span class="wf-n">03</span><div class="wf-vline"></div></div>
+      <div class="wf-content">
+        <div class="wf-tag">Day 3 — First Article Published</div>
+        <div class="wf-title">Your Content Velocity Begins</div>
+        <p class="wf-desc">The first article goes live at 7AM IST. From this point, one article publishes daily — researched, written, formatted, metadata complete, schema applied, and submitted to Google Search Console via sitemap ping. Your content footprint begins compounding immediately.</p>
+        <div class="wf-chips"><span class="wf-chip">7AM Daily Publishing</span><span class="wf-chip">Auto GSC Ping</span><span class="wf-chip">Full Metadata</span><span class="wf-chip">Schema Included</span></div>
+      </div>
+    </div>
+    <div class="wf-row">
+      <div class="wf-num-col"><span class="wf-n">04</span><div class="wf-vline"></div></div>
+      <div class="wf-content">
+        <div class="wf-tag">Monthly — Reporting & Recalibration</div>
+        <div class="wf-title">Rankings Tracked. Strategy Adjusted Monthly.</div>
+        <p class="wf-desc">Every month, MAMA delivers a ranking performance report — which articles are climbing, which are stuck, which need expansion. Topic strategy adjusts based on actual ranking signals: articles near page 1 get updated and expanded to push through; underperforming topics are swapped for higher-opportunity alternatives. Content strategy is never static.</p>
+        <div class="wf-chips"><span class="wf-chip">Monthly Rankings Report</span><span class="wf-chip">Content Refresh Strategy</span><span class="wf-chip">Topic Rebalancing</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="sc-n">365</div><div class="sc-l">Articles published per year — every year</div></div>
+    <div class="stat-card"><div class="sc-n">1,400+</div><div class="sc-l">Words per article — long-form, fully researched</div></div>
+    <div class="stat-card"><div class="sc-n">₹1.09L</div><div class="sc-l">Saved vs. freelancer content at ₹300/article</div></div>
+    <div class="stat-card"><div class="sc-n">72h</div><div class="sc-l">From payment to first published article</div></div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section dark" id="comparison">
+  <div class="section-header">
+    <div class="section-label">The Economics</div>
+    <h2 class="section-h">Freelancers vs In-House Writer<br>vs. MAMA Content Writer</h2>
+  </div>
+  <table class="comp-table">
+    <thead>
+      <tr>
+        <th>Metric</th>
+        <th>Freelancers (₹300/article)</th>
+        <th>In-House Writer</th>
+        <th class="acc">MAMA EMP-004</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Annual cost</td><td class="td-bad">₹1.09L (at ₹300/article, 365 posts)</td><td class="td-bad">₹2.4L–₹3.6L salary</td><td class="td-good acc-col">₹14,999 total</td></tr>
+      <tr><td>Articles per year</td><td>Varies with budget and availability</td><td>100–150 (realistic throughput)</td><td class="td-good acc-col">365 — guaranteed, daily</td></tr>
+      <tr><td>SEO optimisation</td><td class="td-bad">Inconsistent — depends on writer skill</td><td class="td-bad">Requires separate SEO tool + training</td><td class="td-good acc-col">Full SEO by default — every article</td></tr>
+      <tr><td>India-specific context</td><td>Mixed quality</td><td>High, but bandwidth-constrained</td><td class="td-good acc-col">Built-in — prices, brands, regulations</td></tr>
+      <tr><td>CMS publishing</td><td class="td-bad">Manual upload required</td><td class="td-bad">Time spent on formatting, not writing</td><td class="td-good acc-col">Direct API publish — zero manual steps</td></tr>
+      <tr><td>Consistency over 12 months</td><td class="td-bad">Degrades with writer turnover</td><td class="td-bad">Degrades with fatigue and competing priorities</td><td class="td-good acc-col">Identical quality — day 1 to day 365</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section">
+  <div class="testimonial-block">
+    <p class="tb-quote">We went from 12 blog posts per year to 365. Our organic traffic in month six is up 340% compared to six months before MAMA. Our CA even called to ask what we'd changed because the website was showing up everywhere.</p>
+    <div class="tb-author">
+      <div class="tb-avatar">P</div>
+      <div>
+        <div class="tb-name">Priya Nair</div>
+        <div class="tb-role">Founder · Ayurvedic D2C Brand · Kochi</div>
+      </div>
+      <div class="tb-result">
+        <div class="tb-r-n">340%</div>
+        <div class="tb-r-l">organic traffic growth in 6 months</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section dark" id="faq">
+  <div class="section-header">
+    <div class="section-label">Questions & Answers</div>
+    <h2 class="section-h">Everything to Know Before<br>Deploying Your Content Writer</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Will the content sound AI-generated? Is there a risk of Google penalty? <span>+</span></div>
+      <div class="faq-a"><p>Google's official stance is that AI-generated content is acceptable as long as it is genuinely helpful, original, and not produced primarily to manipulate rankings — which is the standard MAMA applies. MAMA articles pass standard AI detection tools at human-comparable scores because they're built with context-specific research, India-localised data, and brand-specific positioning rather than generic output. No MAMA client has received a manual action or ranking penalty attributable to content quality. That said, all content can optionally go through a human review queue before publishing if you want that additional assurance.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Can I specify topics, or does MAMA decide everything? <span>+</span></div>
+      <div class="faq-a"><p>Both. MAMA builds the initial 365-post content calendar based on your niche and keyword research — you approve the first 30 topics before automation starts. Ongoing, you can submit specific topic requests at any time and they're incorporated within 24 hours. You can also entirely defer to MAMA's topic selection, which most clients do after the first month once they see the quality. The default is: MAMA proposes, you have the option to edit or approve, but silence is treated as approval.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How does the CMS integration work? Do I need a developer? <span>+</span></div>
+      <div class="faq-a"><p>No developer required. MAMA's team handles the CMS integration as part of the 72-hour deployment process. For WordPress, MAMA needs an Application Password (generated in your WordPress dashboard under Users → Profile — a two-minute process). For Webflow, a CMS API key is required. For Wix and Squarespace, the integration uses their respective content APIs. If your site uses a custom CMS or headless setup, MAMA's technical team scopes the integration — most non-standard setups are handled within the standard deployment timeline.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Does MAMA handle images for the blog posts? <span>+</span></div>
+      <div class="faq-a"><p>Yes. Each article includes a featured image — either AI-generated, curated from licensed stock, or brief placeholders for your team to replace with proprietary photography. Inline image placement suggestions are written into the article with alt text already completed. For brands with an existing brand photography library, MAMA can be given access to pull and repurpose assets rather than generating new visuals.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">When will we start seeing SEO results? <span>+</span></div>
+      <div class="faq-a"><p>SEO timelines depend on your current domain authority, the competitiveness of your niche, and how indexed and crawled your site currently is. For new or low-authority domains, initial rankings typically appear between months 3–5. For established domains with existing traffic, ranking improvements are typically visible within 6–10 weeks of consistent publishing. The compounding effect is the point: month 12 results are dramatically better than month 3 results, because you have 365 indexed articles working simultaneously, not 12.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What languages does MAMA write content in? <span>+</span></div>
+      <div class="faq-a"><p>English is the primary language — all content is Indian-English, not American or British English. Hindi content is available as an add-on for brands targeting Hindi-first markets. Regional language content (Tamil, Telugu, Kannada, Bengali, Marathi, Gujarati) is available on request and quoted separately based on volume requirements. Most Indian D2C and SME brands start with English and expand to regional languages once English content is established.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="ps-eyebrow"><span class="h-dot"></span>One-Time Deployment</div>
+  <h2 class="ps-h">Deploy Your AI<br>Content Writer Today</h2>
+  <p class="ps-sub">365 SEO-optimised articles. Published daily. India-specific. Forever. One payment.</p>
+  <div class="price-card">
+    <div class="pc-dept">EMP-004 · Content Writer</div>
+    <div class="pc-price">₹14,999</div>
+    <div class="pc-period">One-Time · No Monthly Fee · 365 Articles / Year</div>
+    <ul class="pc-features-list">
+      <li>1 SEO article published daily — 365 per year</li>
+      <li>1,400–2,500 words per article, fully researched</li>
+      <li>India-specific context, pricing, and examples</li>
+      <li>Keyword research + full SEO metadata</li>
+      <li>Schema markup — Article, FAQ, HowTo</li>
+      <li>Direct CMS publishing (WordPress, Webflow, Wix)</li>
+      <li>Featured image — AI-generated or licensed stock</li>
+      <li>Google Search Console sitemap ping on publish</li>
+      <li>Monthly rankings report and content refresh strategy</li>
+      <li>72-hour deployment from payment</li>
+      <li>Optional pre-publish review queue</li>
+    </ul>
+    <button type="button" id="deployTrigger" class="pc-cta df-trigger">Deploy Now · ₹14,999 →</button>
+<div class="deploy-form-wrap" id="deployFormWrap">
+  <div class="deploy-form">
+    <div class="df-header">
+      <div class="df-header-tag">EMP-004 · Content Writer · Client Intake</div>
+      <div class="df-header-title">Tell us about your business<br>and we'll deploy in 48 hrs.</div>
+    </div>
+    <form id="deployForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="hidden" name="_subject" value="New MAMA Deploy Request — Deploy AI Content Writer">
+      <input type="hidden" name="_next" value="">
+      <div class="df-grid">
+        <div class="df-field">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Ravi Kumar" required>
+        </div>
+        <div class="df-field">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="df-field full">
+          <label>Business / Brand Name</label>
+          <input type="text" name="business" placeholder="Your business name" required>
+        </div>
+        <div class="df-field full">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@business.com" required>
+        </div>
+        <div class="df-field full">
+          <label>Your business niche / industry?</label>
+          <input type="text" name="niche" placeholder="e.g. Skincare, EdTech, Real Estate…">
+        </div>
+        <div class="df-field full">
+          <label>Anything else we should know?</label>
+          <input type="text" name="notes" placeholder="Optional notes…">
+        </div>
+      </div>
+      <div class="df-success" id="dfSuccess">
+        <div class="df-success-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="df-success-title">You're on the list.</div>
+        <div class="df-success-sub">Our team will reach out within 24 hours to begin deployment.</div>
+      </div>
+      <button type="submit" class="df-submit" id="dfSubmit">
+        <span class="btn-text">Submit & Deploy in 48 Hours →</span>
+        <span class="btn-loader"><span class="df-loader-dot"></span><span class="df-loader-dot"></span><span class="df-loader-dot"></span></span>
+      </button>
+    </form>
+    <div class="df-note">🔒 Your data is safe. We never spam or sell your details.</div>
+  </div>
+</div>
+    <p class="pc-note">First Article in 72 Hours · Runs Every Day · Zero Subscription</p>
+  </div>
+  <div class="also-bundle">
+    <p class="ab-text"><strong>Need all 4 departments?</strong> Get Social + Ads + Accounts + Content for</p>
+    <a href="https://getmama.online" class="ab-link">₹44,999 — Full Suite →</a>
+  </div>
+</section>
+
+<footer>
+  <div><div class="fl-brand">MAMA</div><div class="fl-sub">AI Department · getmama.online</div></div>
+  <div class="fl-links">
+    <a href="social.html">Social Manager</a>
+    <a href="ads.html">Ads Manager</a>
+    <a href="accounts.html">Accounts Executive</a>
+    <a href="content.html">Content Writer</a>
+    <a href="blog.html">Blog</a>
+    <a href="https://getmama.online">Get MAMA</a>
+  </div>
+</footer>
+<script>
+window.addEventListener('scroll',()=>{const t=document.body.scrollHeight-window.innerHeight;document.getElementById('pb').style.width=(t>0?(window.scrollY/t)*100:0)+'%';});
+function toggleFaq(el){const item=el.closest('.faq-item');const open=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!open)item.classList.add('open');}
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';obs.unobserve(e.target)}});},{threshold:.1});
+document.querySelectorAll('.stat-card,.type-card,.seo-step,.wf-row').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .5s ease, transform .5s ease';obs.observe(el);});
+
+// Deploy form reveal
+(function(){
+  var trigger=document.getElementById('deployTrigger');
+  var wrap=document.getElementById('deployFormWrap');
+  if(trigger && wrap){
+    trigger.addEventListener('click',function(e){
+      e.preventDefault();
+      wrap.classList.toggle('open');
+      trigger.textContent=wrap.classList.contains('open')?'Hide Form ↑':'Deploy Now · ₹14,999 →';
+      if(wrap.classList.contains('open')){
+        setTimeout(function(){wrap.scrollIntoView({behavior:'smooth',block:'center'});},100);
+      }
+    });
+  }
+  // Form submit
+  var form=document.getElementById('deployForm');
+  var btn=document.getElementById('dfSubmit');
+  var success=document.getElementById('dfSuccess');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      btn.classList.add('loading');
+      var data=new FormData(form);
+      fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}})
+        .then(function(r){
+          btn.classList.remove('loading');
+          if(r.ok){
+            form.querySelectorAll('.df-grid,.df-note').forEach(function(el){el.style.display='none';});
+            btn.style.display='none';
+            success.style.display='flex';
+          } else {
+            btn.textContent='Error — Try Again';
+            btn.classList.remove('loading');
+          }
+        })
+        .catch(function(){
+          btn.classList.remove('loading');
+          btn.textContent='Error — Try Again';
+        });
+    });
+  }
+})();
+
+</script>
+<script>
+// ── Mobile hamburger ──
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drawer.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Close on any drawer link tap
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  // Close on outside tap
+  document.addEventListener('click', function(e){
+    if (!btn.contains(e.target) && !drawer.contains(e.target)){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+</body>
+</html>

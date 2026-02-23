@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Ads Manager for Indian Brands | MAMA EMP-002</title>
+<meta name="description" content="MAMA's AI Ads Manager runs your Meta & Google campaigns autonomously — A/B tests creatives, kills underperformers, scales winners. ₹14,999 once. No agency fees.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060608;--s1:#08080a;--s2:#0d0d0f;--b1:#16161a;--b2:#1e1e24;--b3:#28282f;
+  --ink:#eeeae3;--m1:#5c5a55;--m2:#9e9b94;--dim:#2e2e38;
+  --green:#b8f542;--gb:rgba(184,245,66,.22);--gm:rgba(184,245,66,.08);
+  --acc:#c47a1a;--acb:rgba(196,122,26,.35);--acm:rgba(196,122,26,.08);--acd:rgba(196,122,26,.18);
+  --pink:#c4245a;--nav-h:60px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h)+16px)}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--b3);border-radius:2px}
+#pb{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--acc);z-index:9999;transition:width .1s}
+#nav{position:sticky;top:0;z-index:500;background:rgba(6,6,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1);height:var(--nav-h);display:flex;align-items:stretch}
+.nb{padding:0 28px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--b1);gap:2px;min-width:120px}
+.nb-n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--green);line-height:1}
+.nb-s{font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--dim)}
+.nl{display:flex;flex:1;align-items:stretch}
+.nl a{display:flex;align-items:center;padding:0 20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--m1);transition:color .2s;border-bottom:2px solid transparent}
+.nl a:hover{color:var(--ink)}.nl a.here{color:var(--acc);border-bottom-color:var(--acc)}
+.n-cta{margin-left:auto;padding:0 24px;display:flex;align-items:center;border-left:1px solid var(--b1)}
+.n-cta a{background:var(--acc);color:#fff;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:9px 20px;transition:opacity .2s;white-space:nowrap}
+.n-cta a:hover{opacity:.85}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - var(--nav-h));position:relative;overflow:hidden;border-bottom:1px solid var(--b1)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 100% 50%,rgba(196,122,26,.06),transparent 65%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px),repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px);pointer-events:none}
+.hero-left{padding:80px 60px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1;border-right:1px solid var(--b1)}
+.hero-right{padding:60px 50px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.h-emp{display:inline-flex;align-items:center;gap:10px;margin-bottom:28px}
+.h-dot{width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.h-badge{font-size:8px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 14px}
+.h-num{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(30px,3.8vw,54px);line-height:1.06;color:var(--ink);margin-bottom:22px;letter-spacing:-.4px}
+h1 em{font-style:italic;color:var(--acc)}
+.hero-sub{font-size:15px;color:var(--m2);line-height:1.85;margin-bottom:40px;max-width:440px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.btn-p{background:var(--acc);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 28px;transition:opacity .2s;display:inline-block}.btn-p:hover{opacity:.85}
+.btn-g{border:1px solid var(--acb);color:var(--acc);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 24px;transition:all .2s;display:inline-block}.btn-g:hover{background:var(--acm)}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap}
+.hm-item{display:flex;flex-direction:column;gap:3px}
+.hm-n{font-family:'DM Serif Display',serif;font-size:26px;color:var(--acc)}
+.hm-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* DASHBOARD WIDGET */
+.dashboard{width:100%;max-width:380px}
+.db-card{background:var(--s2);border:1px solid var(--b2);padding:0;overflow:hidden}
+.db-header{padding:14px 18px;border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:10px}
+.db-title{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);flex:1}
+.db-live{display:flex;align-items:center;gap:5px;font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--acc)}
+.db-live::before{content:'';width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 1.5s infinite}
+.db-metrics{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--b1)}
+.db-m{padding:16px 14px;border-right:1px solid var(--b1);text-align:center}
+.db-m:last-child{border-right:none}
+.db-m-n{font-family:'DM Serif Display',serif;font-size:22px;color:var(--acc);line-height:1}
+.db-m-l{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.db-campaigns{padding:4px 0}
+.db-camp{display:flex;align-items:center;gap:10px;padding:10px 18px;border-bottom:1px solid var(--b1)}
+.db-camp:last-child{border-bottom:none}
+.db-camp-status{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+.db-camp-status.on{background:var(--acc)}
+.db-camp-status.testing{background:#5b96f8}
+.db-camp-status.paused{background:var(--dim)}
+.db-camp-name{font-size:11px;color:var(--ink);flex:1}
+.db-camp-cpl{font-size:10px;color:var(--m2);margin-left:auto}
+.db-camp-badge{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 7px;border:1px solid}
+.db-camp-badge.win{color:var(--acc);border-color:var(--acb)}
+.db-camp-badge.test{color:#5b96f8;border-color:rgba(91,150,248,.3)}
+.db-camp-badge.off{color:var(--dim);border-color:var(--b2)}
+.db-action{padding:12px 18px;display:flex;align-items:center;gap:8px;background:rgba(196,122,26,.04)}
+.db-action-text{font-size:10px;color:var(--m2);flex:1}
+.db-action-text strong{color:var(--acc)}
+.db-action-time{font-size:9px;color:var(--dim)}
+
+/* TICKER */
+.ticker{border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);height:40px;overflow:hidden;position:relative}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;width:80px;height:100%;z-index:2}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
+.ticker-inner{display:flex;align-items:center;height:100%;animation:tick 35s linear infinite}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.tick-item{display:flex;align-items:center;gap:10px;padding:0 28px;white-space:nowrap;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+.tick-dot{width:3px;height:3px;background:var(--acc);border-radius:50%;flex-shrink:0}
+.tick-item span{color:var(--acc)}
+
+/* SECTIONS */
+.section{padding:80px 60px;border-bottom:1px solid var(--b1)}
+.section.dark{background:var(--s1)}
+.section-label{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.section-h{font-family:'DM Serif Display',serif;font-size:clamp(24px,3vw,40px);color:var(--ink);margin-bottom:16px;line-height:1.15;letter-spacing:-.3px}
+.section-sub{font-size:14px;color:var(--m2);max-width:520px;line-height:1.85}
+.section-header{margin-bottom:52px}
+
+/* CAPABILITIES GRID */
+.cap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.cap-card{background:var(--bg);padding:36px 28px;transition:background .2s}
+.cap-card:hover{background:var(--s1)}
+.cap-icon{font-size:28px;margin-bottom:18px;line-height:1}
+.cap-name{font-size:8px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.cap-title{font-family:'DM Serif Display',serif;font-size:17px;color:var(--ink);margin-bottom:12px;line-height:1.3}
+.cap-desc{font-size:12px;color:var(--m2);line-height:1.8}
+
+/* TIMELINE */
+.timeline{position:relative;padding-left:40px}
+.timeline::before{content:'';position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--b2)}
+.tl-item{position:relative;padding:0 0 48px 40px;border-bottom:1px solid var(--b1)}
+.tl-item:last-child{border-bottom:none;padding-bottom:0}
+.tl-dot{position:absolute;left:-44px;top:4px;width:9px;height:9px;border-radius:50%;border:1px solid var(--acb);background:var(--acm)}
+.tl-week{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.tl-title{font-family:'DM Serif Display',serif;font-size:20px;color:var(--ink);margin-bottom:12px}
+.tl-desc{font-size:13px;color:var(--m2);line-height:1.8;max-width:600px}
+.tl-stat{display:inline-flex;align-items:baseline;gap:6px;margin-top:14px;background:var(--s2);border:1px solid var(--b2);padding:8px 16px}
+.tl-stat-n{font-family:'DM Serif Display',serif;font-size:24px;color:var(--acc)}
+.tl-stat-l{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.stat-card{background:var(--bg);padding:40px 32px;text-align:center;transition:background .2s}
+.stat-card:hover{background:var(--s1)}
+.sc-n{font-family:'DM Serif Display',serif;font-size:52px;color:var(--acc);line-height:1;margin-bottom:8px}
+.sc-l{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);line-height:1.5}
+
+/* TESTIMONIAL */
+.testimonial-block{border:1px solid var(--acb);background:var(--acm);padding:52px 60px;position:relative;overflow:hidden}
+.tb-quote{font-family:'DM Serif Display',serif;font-size:clamp(16px,2.2vw,24px);color:var(--ink);line-height:1.6;margin-bottom:28px;font-style:italic;position:relative;z-index:1}
+.tb-quote::before{content:'\201C';font-size:120px;color:rgba(196,122,26,.08);position:absolute;top:-20px;left:-10px;line-height:1;font-style:normal;z-index:0;font-family:'DM Serif Display',serif}
+.tb-author{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+.tb-avatar{width:48px;height:48px;background:var(--acd);border:1px solid var(--acb);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--acc)}
+.tb-name{font-size:13px;font-weight:600;color:var(--ink)}
+.tb-title{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.tb-result{margin-left:auto;text-align:right}
+.tb-r-n{font-family:'DM Serif Display',serif;font-size:36px;color:var(--acc)}
+.tb-r-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* COMPARISON */
+.comp-table{width:100%;border-collapse:collapse;border:1px solid var(--b1)}
+.comp-table th{padding:14px 20px;font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);background:var(--s2);border-bottom:1px solid var(--b2);text-align:left}
+.comp-table th.acc-col{color:var(--acc)}
+.comp-table td{padding:16px 20px;border-bottom:1px solid var(--b1);font-size:13px;color:var(--m2);vertical-align:top}
+.comp-table tr:last-child td{border-bottom:none}
+.comp-table tr:hover td{background:rgba(255,255,255,.015)}
+.comp-table td:first-child{color:var(--ink);font-weight:500;font-size:12px}
+.td-bad{color:var(--pink)}.td-good{color:var(--acc);font-weight:600}
+.comp-table td.acc-col{background:rgba(196,122,26,.04)}
+
+/* FAQ */
+.faq-list{border:1px solid var(--b1)}
+.faq-item{border-bottom:1px solid var(--b1)}.faq-item:last-child{border-bottom:none}
+.faq-q{padding:20px 24px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;transition:background .15s;line-height:1.5}
+.faq-q:hover{background:var(--s1)}.faq-q span{color:var(--acc);font-size:20px;font-weight:300;flex-shrink:0;line-height:1}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 24px}
+.faq-item.open .faq-a{max-height:500px;padding:0 24px 20px}
+.faq-a p{font-size:13px;color:var(--m2);line-height:1.85;margin:0}
+
+/* PRICING */
+.pricing-section{padding:100px 60px;text-align:center;position:relative;overflow:hidden}
+.pricing-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(196,122,26,.05),transparent 70%);pointer-events:none}
+.ps-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 16px;margin-bottom:24px}
+.ps-h{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,52px);color:var(--ink);margin-bottom:16px;letter-spacing:-.5px}
+.ps-sub{font-size:14px;color:var(--m2);max-width:480px;margin:0 auto 44px;line-height:1.85}
+.price-card{display:inline-block;background:var(--s1);border:1px solid var(--acb);padding:52px 64px;text-align:center;position:relative;z-index:1}
+.pc-dept{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.pc-price{font-family:'DM Serif Display',serif;font-size:72px;color:var(--ink);line-height:1;margin-bottom:6px}
+.pc-period{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:32px}
+.pc-features-list{list-style:none;text-align:left;margin-bottom:36px;display:flex;flex-direction:column;gap:0}
+.pc-features-list li{padding:10px 0;border-bottom:1px solid var(--b1);font-size:13px;color:var(--m2);display:flex;align-items:flex-start;gap:10px;line-height:1.6}
+.pc-features-list li:last-child{border-bottom:none}
+.pc-features-list li::before{content:'✓';color:var(--acc);font-weight:700;flex-shrink:0;margin-top:1px}
+.pc-cta{background:var(--acc);color:#fff;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px 40px;display:block;transition:opacity .2s}.pc-cta:hover{opacity:.85}
+.pc-note{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:16px}
+.also-bundle{margin-top:28px;padding:20px 24px;border:1px solid var(--b2);display:inline-flex;align-items:center;gap:16px;background:var(--s2)}
+.ab-text{font-size:12px;color:var(--m2)}.ab-text strong{color:var(--ink)}
+.ab-link{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);white-space:nowrap}
+
+footer{padding:52px 60px;border-top:1px solid var(--b1);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px}
+.fl-brand{font-family:'DM Serif Display',serif;font-size:24px;color:var(--green)}
+.fl-sub{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.fl-links{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 40px}
+.fl-links a{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);transition:color .2s}.fl-links a:hover{color:var(--green)}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:auto}
+  .hero-right{display:none}
+  .hero-left{padding:60px 30px}
+  .section{padding:60px 24px}
+  .cap-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-section{padding:60px 24px}
+  .price-card{padding:36px 28px;width:100%}
+  footer{padding:36px 24px;flex-direction:column}
+  .testimonial-block{padding:36px 28px}
+  .tb-result{display:none}
+  .timeline{padding-left:20px}
+  .tl-item{padding-left:24px}
+  .tl-dot{left:-24px}
+}
+
+/* ── DEPLOY FORM ── */
+.df-trigger{position:relative;overflow:hidden;cursor:pointer;transition:opacity .2s}
+.df-trigger:hover{opacity:.85}
+.df-trigger::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.07);opacity:0;transition:opacity .2s}
+.df-trigger:hover::after{opacity:1}
+
+.deploy-form-wrap{max-height:0;overflow:hidden;transition:max-height .7s cubic-bezier(.16,1,.3,1),opacity .4s ease;opacity:0;margin-top:0}
+.deploy-form-wrap.open{max-height:900px;opacity:1;margin-top:24px}
+
+.deploy-form{background:var(--s1);border:1px solid var(--acb);padding:40px;position:relative;text-align:left;max-width:520px;margin:0 auto}
+.deploy-form::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--acc)}
+
+.df-header{margin-bottom:28px}
+.df-header-tag{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.df-header-title{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);line-height:1.3}
+
+.df-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.df-field{position:relative;grid-column:auto}
+.df-field.full{grid-column:1/-1}
+.df-field label{display:block;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:6px;transition:color .2s}
+.df-field:focus-within label{color:var(--acc)}
+.df-field input,.df-field select,.df-field textarea{
+  width:100%;background:var(--bg);border:1px solid var(--b3);color:var(--ink);
+  font-family:'DM Sans',sans-serif;font-size:13px;padding:12px 14px;
+  outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none
+}
+.df-field input::placeholder,.df-field textarea::placeholder{color:var(--m1)}
+.df-field input:focus,.df-field select:focus,.df-field textarea:focus{
+  border-color:var(--acc);box-shadow:0 0 0 3px var(--acm)
+}
+.df-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235c5a55'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer}
+.df-field select option{background:var(--s2)}
+
+.df-submit{width:100%;background:var(--acc);color:#fff;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px;border:none;cursor:pointer;margin-top:6px;position:relative;overflow:hidden;transition:opacity .2s}
+.df-submit:hover{opacity:.85}
+.df-submit .btn-text{transition:opacity .3s,transform .3s;display:block}
+.df-submit .btn-loader{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.df-submit.loading .btn-text{opacity:0;transform:translateY(-8px)}
+.df-submit.loading .btn-loader{opacity:1}
+.df-loader-dot{width:6px;height:6px;border-radius:50%;background:#fff;margin:0 3px;animation:df-bounce .6s ease-in-out infinite}
+.df-loader-dot:nth-child(2){animation-delay:.1s}
+.df-loader-dot:nth-child(3){animation-delay:.2s}
+@keyframes df-bounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+
+.df-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:32px 0}
+.df-success-icon{width:48px;height:48px;border-radius:50%;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:16px;animation:df-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes df-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.df-success-title{font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:8px}
+.df-success-sub{font-size:13px;color:var(--m2)}
+
+.df-note{font-size:10px;color:var(--dim);text-align:center;margin-top:16px;letter-spacing:.5px}
+
+/* Scan-line animation on open */
+@keyframes df-scan{0%{background-position:0 -100%}100%{background-position:0 200%}}
+.deploy-form-wrap.open .deploy-form::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to bottom,transparent 40%,rgba(var(--acc-rgb),.04) 50%,transparent 60%);
+  background-size:100% 200%;animation:df-scan 2s ease-out 1;
+}
+
+
+/* ── MOBILE NAV ── */
+.nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 20px;cursor:pointer;border-left:1px solid var(--b1);height:100%;background:none;border-top:none;border-right:none;border-bottom:none;margin-left:auto}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav-drawer{display:none;flex-direction:column;background:rgba(6,6,8,.98);border-bottom:1px solid var(--b1);padding:0;max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);position:sticky;top:var(--nav-h);z-index:499}
+.mobile-nav-drawer.open{max-height:400px}
+.mobile-nav-drawer a{display:flex;align-items:center;padding:14px 24px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m2);border-bottom:1px solid var(--b1);transition:color .2s,background .2s}
+.mobile-nav-drawer a:hover,.mobile-nav-drawer a.here{color:var(--ink);background:var(--s1)}
+.mobile-nav-drawer a:last-child{border-bottom:none;background:var(--acc);color:#fff;justify-content:center}
+@media(max-width:768px){
+  .nl,.n-cta{display:none!important}
+  .nav-hamburger{display:flex}
+  .mobile-nav-drawer{display:flex}
+  .nb{min-width:unset}
+}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr!important;min-height:unset!important}
+  .hero-left{padding:48px 24px!important;border-right:none!important;border-bottom:1px solid var(--b1)}
+  .hero-right{padding:32px 24px!important}
+  .hm-grid{grid-template-columns:1fr 1fr!important}
+  section,.section{padding:60px 20px!important}
+  .feat-grid,.steps-grid,.stat-grid,.how-grid,.case-grid{grid-template-columns:1fr!important}
+  .feat-card,.step-card,.stat-card,.case-card{width:100%!important}
+  .compare-grid,.tb-grid,.wf-grid{grid-template-columns:1fr!important}
+  .df-grid{grid-template-columns:1fr!important}
+  .deploy-form{padding:24px!important}
+  .also-bundle{flex-direction:column!important;gap:12px!important;text-align:center}
+  .pricing-section{padding:60px 20px!important}
+  .price-card{padding:28px 20px!important;width:100%!important}
+  h1,.ps-h{font-size:clamp(28px,8vw,48px)!important}
+  .h1-big{font-size:clamp(30px,9vw,52px)!important}
+  .tick-wrap{display:none}
+  .n-cta{display:none!important}
+  footer{padding:32px 20px!important;flex-direction:column!important;gap:20px!important}
+  .fl-links{grid-template-columns:1fr 1fr!important;gap:12px!important}
+}
+@media(max-width:480px){
+  .hm-grid{grid-template-columns:1fr!important}
+  .cta-btns{flex-direction:column!important}
+  .hero-ctas{flex-direction:column!important;align-items:stretch!important}
+  .hero-ctas a{text-align:center!important}
+}
+
+/* ── Hamburger drawer fix: always flex, hidden via max-height ── */
+@media(max-width:768px){
+  .mobile-nav-drawer{display:flex!important;pointer-events:none}
+  .mobile-nav-drawer.open{pointer-events:auto}
+  .blog-mobile-drawer{display:flex!important;pointer-events:none}
+  .blog-mobile-drawer.open{pointer-events:auto}
+}
+</style>
+</head>
+<body>
+<div id="pb"></div>
+<nav id="nav">
+  <a href="index.html" class="nb"><span class="nb-n">MAMA</span><span class="nb-s">AI Department</span></a>
+  <div class="nl">
+    <a href="index.html">Home</a>
+    <a href="social.html">Social</a>
+    <a href="ads.html" class="here">Ads</a>
+    <a href="accounts.html">Accounts</a>
+    <a href="content.html">Content</a>
+    <a href="blog.html">Blog</a>
+    <a href="#pricing">Contact</a>
+  </div>
+  <div class="n-cta"><a href="#pricing">Deploy · ₹14,999 →</a></div>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <a href="index.html">Home</a>
+  <a href="social.html">Social</a>
+  <a href="ads.html" class="here">Ads</a>
+  <a href="accounts.html">Accounts</a>
+  <a href="content.html">Content</a>
+  <a href="blog.html">Blog</a>
+  <a href="#pricing">Contact</a>
+  <a href="#pricing">Deploy · ₹14,999 →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div><div class="hero-grid"></div>
+  <div class="hero-left">
+    <div class="h-emp">
+      <div class="h-dot"></div>
+      <span class="h-badge">EMP-002 · Active</span>
+      <span class="h-num">Ads Manager</span>
+    </div>
+    <h1>Meta & Google Ads That<br><em>Optimise Themselves</em></h1>
+    <p class="hero-sub">MAMA's AI Ads Manager runs your campaigns autonomously — A/B testing creatives, reallocating budgets, killing underperformers, scaling winners. 24/7, without a single login from your side.</p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn-p">Deploy Ads Manager · ₹14,999 →</a>
+      <a href="#how-it-works" class="btn-g">See the Optimisation Loop</a>
+    </div>
+    <div class="hero-meta">
+      <div class="hm-item"><span class="hm-n">340</span><span class="hm-l">Leads in 6 Weeks</span></div>
+      <div class="hm-item"><span class="hm-n">₹2.4L</span><span class="hm-l">Revenue Attributed</span></div>
+      <div class="hm-item"><span class="hm-n">0</span><span class="hm-l">Logins Required</span></div>
+      <div class="hm-item"><span class="hm-n">₹0</span><span class="hm-l">Agency Fees</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="dashboard">
+      <div class="db-card">
+        <div class="db-header">
+          <span class="db-title">Campaign Dashboard</span>
+          <span class="db-live">AI Active</span>
+        </div>
+        <div class="db-metrics">
+          <div class="db-m"><div class="db-m-n">₹187</div><div class="db-m-l">CPL Today</div></div>
+          <div class="db-m"><div class="db-m-n">24</div><div class="db-m-l">Leads Today</div></div>
+          <div class="db-m"><div class="db-m-n">4.2×</div><div class="db-m-l">ROAS</div></div>
+        </div>
+        <div class="db-campaigns">
+          <div class="db-camp">
+            <div class="db-camp-status on"></div>
+            <div class="db-camp-name">Skincare Bundle — Lookalike 3%</div>
+            <div class="db-camp-badge win">WINNER</div>
+          </div>
+          <div class="db-camp">
+            <div class="db-camp-status testing"></div>
+            <div class="db-camp-name">New Creative Variant — Video</div>
+            <div class="db-camp-badge test">TESTING</div>
+          </div>
+          <div class="db-camp">
+            <div class="db-camp-status on"></div>
+            <div class="db-camp-name">Retargeting — Cart Abandon</div>
+            <div class="db-camp-badge win">SCALING</div>
+          </div>
+          <div class="db-camp">
+            <div class="db-camp-status paused"></div>
+            <div class="db-camp-name">Interest — Beauty 25-34 F</div>
+            <div class="db-camp-badge off">PAUSED</div>
+          </div>
+        </div>
+        <div class="db-action">
+          <div class="db-action-text">AI reallocated <strong>₹800/day</strong> budget from paused set to winner</div>
+          <div class="db-action-time">14 min ago</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="tick-item"><span class="tick-dot"></span>Continuous optimisation — evaluates signals every few hours, not weekly</span>
+    <span class="tick-item"><span class="tick-dot"></span>Meta (Facebook & Instagram) <span>+</span> Google (Search & Display)</span>
+    <span class="tick-item"><span class="tick-dot"></span>No agency fees · No management retainer · No % of ad spend</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>340 leads</span> generated for a D2C brand in 6 weeks — zero manual logins</span>
+    <span class="tick-item"><span class="tick-dot"></span>AI-generated creative variants tested autonomously</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>₹14,999 once</span> — campaigns run forever, no renewal</span>
+    <span class="tick-item"><span class="tick-dot"></span>Continuous optimisation — evaluates signals every few hours, not weekly</span>
+    <span class="tick-item"><span class="tick-dot"></span>Meta (Facebook & Instagram) <span>+</span> Google (Search & Display)</span>
+    <span class="tick-item"><span class="tick-dot"></span>No agency fees · No management retainer · No % of ad spend</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>340 leads</span> generated for a D2C brand in 6 weeks — zero manual logins</span>
+    <span class="tick-item"><span class="tick-dot"></span>AI-generated creative variants tested autonomously</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>₹14,999 once</span> — campaigns run forever, no renewal</span>
+  </div>
+</div>
+
+<!-- CAPABILITIES -->
+<section class="section" id="capabilities">
+  <div class="section-header">
+    <div class="section-label">What the AI Does</div>
+    <h2 class="section-h">Six Capabilities Human Managers<br>Can't Match in Consistency</h2>
+    <p class="section-sub">Great campaign management requires constant attention — signals change hourly, not weekly. MAMA's AI never sleeps, never misses a trend, never delays acting on data.</p>
+  </div>
+  <div class="cap-grid">
+    <div class="cap-card">
+      <div class="cap-icon">⚡</div>
+      <div class="cap-name">A/B Testing</div>
+      <div class="cap-title">Autonomous Creative Testing at Scale</div>
+      <div class="cap-desc">Multiple creative and copy variants deploy simultaneously. Statistically underperforming variants are paused within 48–72 hours. Budget flows automatically to proven combinations before opportunity windows close.</div>
+    </div>
+    <div class="cap-card">
+      <div class="cap-icon">🎯</div>
+      <div class="cap-name">Audience Intelligence</div>
+      <div class="cap-title">Refines Who It Targets As It Learns</div>
+      <div class="cap-desc">As conversion data accumulates, lookalike audiences and interest targeting adjust based on who is actually converting. The AI targets better in week four than it does in week one — and keeps improving.</div>
+    </div>
+    <div class="cap-card">
+      <div class="cap-icon">💰</div>
+      <div class="cap-name">Budget Reallocation</div>
+      <div class="cap-title">Money Moves Toward Winners Automatically</div>
+      <div class="cap-desc">Spend shifts from ad sets with deteriorating CPL signals to those showing improvement — continuously, not once per week. Budget is never locked into a poor performer because a review hasn't been scheduled yet.</div>
+    </div>
+    <div class="cap-card">
+      <div class="cap-icon">🔄</div>
+      <div class="cap-name">Fatigue Detection</div>
+      <div class="cap-title">Kills Declining Ads Before They Waste Budget</div>
+      <div class="cap-desc">When frequency climbs and CTR drops on a specific creative, new variants are queued automatically. Ad fatigue doesn't silently drain budget for days between manual check-ins — MAMA catches it in hours.</div>
+    </div>
+    <div class="cap-card">
+      <div class="cap-icon">📊</div>
+      <div class="cap-name">Cross-Platform Optimisation</div>
+      <div class="cap-title">Meta + Google, Optimised Together</div>
+      <div class="cap-desc">Both Meta (Facebook & Instagram) and Google (Search & Display) run under a unified strategy. Budget shifts cross-platform toward whichever channel is delivering better CPL at any given moment.</div>
+    </div>
+    <div class="cap-card">
+      <div class="cap-icon">📈</div>
+      <div class="cap-name">Live Reporting</div>
+      <div class="cap-title">Full Visibility, Zero Manual Export</div>
+      <div class="cap-desc">CPL, ROAS, impressions, CTR, conversion value — all updated continuously on your MAMA dashboard. Access anytime without exporting from Ads Manager. Daily summary delivered to your inbox automatically.</div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="section dark" id="how-it-works">
+  <div class="section-header">
+    <div class="section-label">The Optimisation Loop</div>
+    <h2 class="section-h">Six Weeks From Deployment<br>to Peak Campaign Performance</h2>
+    <p class="section-sub">Here's exactly what MAMA's Ads Manager does — week by week — based on a real D2C brand deployment.</p>
+  </div>
+  <div class="timeline">
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-week">Deployment</div>
+      <div class="tl-title">Setup & Go Live in 72 Hours</div>
+      <p class="tl-desc">You connect your Meta Business Account and Google Ads account, share your product details, target audience brief, and available creative assets. MAMA's team configures initial campaign structure, launches 4 creative variants across 2 audience segments, and campaigns go live.</p>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-week">Weeks 1–2 — Calibration Phase</div>
+      <div class="tl-title">Data Collection. CPL Is Higher. That's Normal.</div>
+      <p class="tl-desc">The AI accumulates performance data across all variants and audience segments. CPL during calibration is typically 20–35% higher than the eventual steady state — the AI needs enough signals to make meaningful decisions. No action is taken on instinct during this phase; every change is data-backed.</p>
+      <div class="tl-stat"><span class="tl-stat-n">7</span><span class="tl-stat-l">leads/day in calibration phase</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-week">Weeks 3–4 — Optimisation Phase</div>
+      <div class="tl-title">Two Variants Paused. One Winner Emerges.</div>
+      <p class="tl-desc">Statistically underperforming ad sets are paused. Budget concentrates on the top-performing creative-audience combination. A third audience segment opens based on early conversion signals. CPL drops as the AI identifies what's working and doubles down on it.</p>
+      <div class="tl-stat"><span class="tl-stat-n">14</span><span class="tl-stat-l">leads/day · CPL down 31%</span></div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-dot"></div>
+      <div class="tl-week">Weeks 5–6 — Scale Phase</div>
+      <div class="tl-title">Proven Winners Get More Budget. Volume Climbs.</div>
+      <p class="tl-desc">With two proven creative-audience combinations established, daily budget is increased on the top-performing ad set. Lead volume climbs. ROAS improves further as the conversion data volume gives the platform algorithm more signal to find high-intent users.</p>
+      <div class="tl-stat"><span class="tl-stat-n">24</span><span class="tl-stat-l">leads/day · ₹2.4L revenue attributed</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="sc-n">340</div><div class="sc-l">Leads in 6 weeks for a Chennai D2C brand</div></div>
+    <div class="stat-card"><div class="sc-n">31%</div><div class="sc-l">CPL reduction from calibration to optimisation phase</div></div>
+    <div class="stat-card"><div class="sc-n">₹0</div><div class="sc-l">Agency management fees — ever</div></div>
+    <div class="stat-card"><div class="sc-n">24/7</div><div class="sc-l">Continuous monitoring — not once-a-week check-ins</div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section dark">
+  <div class="testimonial-block">
+    <p class="tb-quote">I checked the dashboard once in six weeks — just out of curiosity. Everything was already optimised better than we'd ever managed manually. MAMA did what our agency charged ₹28,000 a month to do, and it did it better.</p>
+    <div class="tb-author">
+      <div class="tb-avatar">S</div>
+      <div>
+        <div class="tb-name">Suresh Karthik</div>
+        <div class="tb-title">Founder · D2C Skincare Brand · Chennai</div>
+      </div>
+      <div class="tb-result">
+        <div class="tb-r-n">₹2.4L</div>
+        <div class="tb-r-l">revenue in 6 weeks</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section" id="comparison">
+  <div class="section-header">
+    <div class="section-label">The Real Economics</div>
+    <h2 class="section-h">Agency vs. In-House<br>vs. MAMA Ads Manager</h2>
+  </div>
+  <table class="comp-table">
+    <thead>
+      <tr>
+        <th>Metric</th>
+        <th>Typical Agency</th>
+        <th>In-House Exec</th>
+        <th class="acc-col">MAMA EMP-002</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Monthly cost</td><td class="td-bad">₹20K–₹40K + 10–15% of spend</td><td class="td-bad">₹25K–₹35K salary</td><td class="td-good acc-col">₹0 after one-time fee</td></tr>
+      <tr><td>Optimisation cadence</td><td>Weekly review, 1–2 changes/week</td><td>Ad-hoc, reactive</td><td class="td-good acc-col">Every few hours, 24/7</td></tr>
+      <tr><td>Creative testing</td><td>Manual A/B, 1–2 variants/month</td><td>Depends on skill</td><td class="td-good acc-col">Autonomous — multiple variants simultaneously</td></tr>
+      <tr><td>Transparency</td><td class="td-bad">Monthly PDF reports, black-box</td><td>High but time-consuming</td><td class="td-good acc-col">Live dashboard — full visibility always</td></tr>
+      <tr><td>Platforms</td><td>Usually one (Meta OR Google)</td><td>Usually one</td><td class="td-good acc-col">Meta + Google, unified strategy</td></tr>
+      <tr><td>Year 1 cost (₹40K ad spend/mo)</td><td class="td-bad">₹3.6L–₹7.2L fees + 10–15% of ₹4.8L</td><td class="td-bad">₹3.6L–₹4.2L</td><td class="td-good acc-col">₹14,999 total</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- FAQ -->
+<section class="section dark" id="faq">
+  <div class="section-header">
+    <div class="section-label">Common Questions</div>
+    <h2 class="section-h">What You Need to Know<br>Before Deploying</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What is the minimum ad budget required for MAMA to be effective? <span>+</span></div>
+      <div class="faq-a"><p>MAMA's Ads Manager works with budgets from ₹15,000/month upwards. Smaller budgets limit A/B testing velocity — the AI needs sufficient conversion data to make statistically meaningful decisions. ₹30,000–₹50,000/month is the sweet spot for rapid optimisation cycles. At ₹15,000/month, calibration takes longer but still delivers meaningful improvements over unmanaged campaigns.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do I need to provide ad creatives, or does MAMA generate them? <span>+</span></div>
+      <div class="faq-a"><p>MAMA generates AI creative variants based on your brand assets, product images, and visual guidelines. You can also supply your own creatives — most brands use a combination, with MAMA-generated variants for volume testing and founder-directed creatives for hero campaigns. There is no additional cost for AI-generated creative variants.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">How does MAMA handle products with seasonal demand? <span>+</span></div>
+      <div class="faq-a"><p>Seasonal strategy adjustments — pre-Diwali push, summer product focus, end-of-financial-year offers — are briefed to MAMA at any time and implemented within 24–48 hours. The AI then handles execution autonomously within the new seasonal parameters. Budget scaling for peak periods is managed with your pre-approval or within limits you define during setup.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What if the campaigns aren't performing well after calibration? <span>+</span></div>
+      <div class="faq-a"><p>Underperformance after the calibration phase triggers a structured diagnosis: MAMA's team reviews creative quality, audience definition, landing page conversion rate, and offer competitiveness. Most underperformance issues resolve to one of three root causes — weak creative, weak offer, or weak landing page — and MAMA's team provides specific actionable recommendations. The AI component of the setup is rarely the limiting factor.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do I still have access to my own Meta and Google Ads accounts? <span>+</span></div>
+      <div class="faq-a"><p>Yes. MAMA operates as an admin on your existing ad accounts — you retain full ownership and can log in at any time. MAMA's AI Manager works within your accounts rather than running ads through a MAMA-owned account. This means your conversion history, pixel data, and audience insights accumulate in your own account throughout the engagement.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="ps-eyebrow"><span class="h-dot"></span>One-Time Deployment</div>
+  <h2 class="ps-h">Deploy Your AI<br>Ads Manager Today</h2>
+  <p class="ps-sub">Campaigns that run, test, and optimise themselves — 24/7. No agency. No retainer. One payment.</p>
+  <div class="price-card">
+    <div class="pc-dept">EMP-002 · Ads Manager</div>
+    <div class="pc-price">₹14,999</div>
+    <div class="pc-period">One-Time · No Monthly Fee · No % of Spend</div>
+    <ul class="pc-features-list">
+      <li>Meta (Facebook & Instagram) campaign management</li>
+      <li>Google Ads (Search & Display) management</li>
+      <li>Autonomous A/B creative testing</li>
+      <li>Real-time budget reallocation to winning ad sets</li>
+      <li>Lookalike and interest audience refinement</li>
+      <li>Creative fatigue detection and auto-refresh</li>
+      <li>Live performance dashboard — always accessible</li>
+      <li>AI-generated creative variants — included</li>
+      <li>Daily performance report to your inbox</li>
+      <li>72-hour deployment from account access</li>
+    </ul>
+    <button type="button" id="deployTrigger" class="pc-cta df-trigger">Deploy Now · ₹14,999 →</button>
+<div class="deploy-form-wrap" id="deployFormWrap">
+  <div class="deploy-form">
+    <div class="df-header">
+      <div class="df-header-tag">EMP-002 · Ads Manager · Client Intake</div>
+      <div class="df-header-title">Tell us about your business<br>and we'll deploy in 48 hrs.</div>
+    </div>
+    <form id="deployForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="hidden" name="_subject" value="New MAMA Deploy Request — Deploy AI Ads Manager">
+      <input type="hidden" name="_next" value="">
+      <div class="df-grid">
+        <div class="df-field">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Ravi Kumar" required>
+        </div>
+        <div class="df-field">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="df-field full">
+          <label>Business / Brand Name</label>
+          <input type="text" name="business" placeholder="Your business name" required>
+        </div>
+        <div class="df-field full">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@business.com" required>
+        </div>
+        <div class="df-field full">
+          <label>Current monthly ad spend?</label>
+          <input type="text" name="monthly_ad_spend" placeholder="e.g. ₹10,000–₹50,000">
+        </div>
+        <div class="df-field full">
+          <label>Anything else we should know?</label>
+          <input type="text" name="notes" placeholder="Optional notes…">
+        </div>
+      </div>
+      <div class="df-success" id="dfSuccess">
+        <div class="df-success-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="df-success-title">You're on the list.</div>
+        <div class="df-success-sub">Our team will reach out within 24 hours to begin deployment.</div>
+      </div>
+      <button type="submit" class="df-submit" id="dfSubmit">
+        <span class="btn-text">Submit & Deploy in 48 Hours →</span>
+        <span class="btn-loader"><span class="df-loader-dot"></span><span class="df-loader-dot"></span><span class="df-loader-dot"></span></span>
+      </button>
+    </form>
+    <div class="df-note">🔒 Your data is safe. We never spam or sell your details.</div>
+  </div>
+</div>
+    <p class="pc-note">Deployed in 72 Hours · No Agency Fees · No % of Ad Spend · Ever</p>
+  </div>
+  <div class="also-bundle">
+    <p class="ab-text"><strong>Need all 4 departments?</strong> Get Social + Ads + Accounts + Content for</p>
+    <a href="https://getmama.online" class="ab-link">₹44,999 — Full Suite →</a>
+  </div>
+</section>
+
+<footer>
+  <div><div class="fl-brand">MAMA</div><div class="fl-sub">AI Department · getmama.online</div></div>
+  <div class="fl-links">
+    <a href="social.html">Social Manager</a>
+    <a href="ads.html">Ads Manager</a>
+    <a href="accounts.html">Accounts Executive</a>
+    <a href="content.html">Content Writer</a>
+    <a href="blog.html">Blog</a>
+    <a href="https://getmama.online">Get MAMA</a>
+  </div>
+</footer>
+
+<script>
+window.addEventListener('scroll',()=>{const t=document.body.scrollHeight-window.innerHeight;document.getElementById('pb').style.width=(t>0?(window.scrollY/t)*100:0)+'%';});
+function toggleFaq(el){const item=el.closest('.faq-item');const open=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!open)item.classList.add('open');}
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';obs.unobserve(e.target)}});},{threshold:.1});
+document.querySelectorAll('.stat-card,.cap-card,.tl-item').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .5s ease, transform .5s ease';obs.observe(el);});
+
+// Deploy form reveal
+(function(){
+  var trigger=document.getElementById('deployTrigger');
+  var wrap=document.getElementById('deployFormWrap');
+  if(trigger && wrap){
+    trigger.addEventListener('click',function(e){
+      e.preventDefault();
+      wrap.classList.toggle('open');
+      trigger.textContent=wrap.classList.contains('open')?'Hide Form ↑':'Deploy Now · ₹14,999 →';
+      if(wrap.classList.contains('open')){
+        setTimeout(function(){wrap.scrollIntoView({behavior:'smooth',block:'center'});},100);
+      }
+    });
+  }
+  // Form submit
+  var form=document.getElementById('deployForm');
+  var btn=document.getElementById('dfSubmit');
+  var success=document.getElementById('dfSuccess');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      btn.classList.add('loading');
+      var data=new FormData(form);
+      fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}})
+        .then(function(r){
+          btn.classList.remove('loading');
+          if(r.ok){
+            form.querySelectorAll('.df-grid,.df-note').forEach(function(el){el.style.display='none';});
+            btn.style.display='none';
+            success.style.display='flex';
+          } else {
+            btn.textContent='Error — Try Again';
+            btn.classList.remove('loading');
+          }
+        })
+        .catch(function(){
+          btn.classList.remove('loading');
+          btn.textContent='Error — Try Again';
+        });
+    });
+  }
+})();
+
+</script>
+<script>
+// ── Mobile hamburger ──
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drawer.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Close on any drawer link tap
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  // Close on outside tap
+  document.addEventListener('click', function(e){
+    if (!btn.contains(e.target) && !drawer.contains(e.target)){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+</body>
+</html>

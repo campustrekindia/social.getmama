@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MAMA — AI Department for Indian SMEs | Replace 4 Employees for ₹44,999 Once</title>
+<meta name="description" content="MAMA gives Indian SMEs a full AI department — Social Manager, Ads Manager, Accounts Executive & Content Writer. One-time ₹44,999. No salaries, no excuses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060608;--s1:#08080a;--s2:#0d0d0f;--s3:#111115;
+  --b1:#16161a;--b2:#1e1e24;--b3:#28282f;
+  --ink:#eeeae3;--m1:#5c5a55;--m2:#9e9b94;--dim:#2e2e38;
+  --green:#b8f542;--gb:rgba(184,245,66,.22);--gm:rgba(184,245,66,.08);
+  --acc:#0ea5a0;--acb:rgba(14,165,160,.3);--acm:rgba(14,165,160,.08);
+  --gold:#c47a1a;--violet:#7c52d4;--pink:#c4245a;
+  --nav-h:60px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--b3);border-radius:2px}
+
+/* ── PROGRESS ── */
+#pb{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--green);z-index:9999;transition:width .1s}
+
+/* ── NAV ── */
+#nav{position:sticky;top:0;z-index:500;background:rgba(6,6,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1);height:var(--nav-h);display:flex;align-items:stretch}
+.nb{padding:0 28px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--b1);gap:2px;min-width:120px}
+.nb-n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--green);line-height:1}
+.nb-s{font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--dim)}
+.nl{display:flex;flex:1;align-items:stretch}
+.nl a{display:flex;align-items:center;padding:0 20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--m1);transition:color .2s;border-bottom:2px solid transparent}
+.nl a:hover{color:var(--ink)}
+.nl a.here{color:var(--green);border-bottom-color:var(--green)}
+.n-cta{margin-left:auto;padding:0 24px;display:flex;align-items:center;border-left:1px solid var(--b1)}
+.n-cta a{background:var(--green);color:#060608;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:9px 20px;transition:opacity .2s;white-space:nowrap}
+.n-cta a:hover{opacity:.85}
+
+/* ── HERO ── */
+.hero{min-height:calc(100vh - var(--nav-h));display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:80px 40px;position:relative;overflow:hidden;border-bottom:1px solid var(--b1)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 40%,rgba(184,245,66,.05) 0%,transparent 60%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px),repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px);pointer-events:none}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;margin-bottom:32px;border:1px solid var(--b3);padding:6px 16px;font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--m2)}
+.hero-dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.hero h1{font-family:'DM Serif Display',serif;font-size:clamp(40px,7vw,88px);line-height:1.05;letter-spacing:-1px;max-width:900px;margin-bottom:28px}
+.hero h1 em{font-style:italic;color:var(--green)}
+.hero-sub{font-size:18px;color:var(--m2);max-width:580px;margin:0 auto 48px;line-height:1.6}
+.hero-ctas{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:var(--green);color:#060608;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 32px;transition:opacity .2s}
+.btn-primary:hover{opacity:.85}
+.btn-ghost{border:1px solid var(--b3);color:var(--m2);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 32px;transition:all .2s}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.hero-stat{margin-top:80px;display:flex;gap:0;border:1px solid var(--b2);width:fit-content;margin-left:auto;margin-right:auto}
+.hero-stat-item{padding:20px 40px;text-align:center;border-right:1px solid var(--b2)}
+.hero-stat-item:last-child{border-right:none}
+.hero-stat-n{font-family:'DM Serif Display',serif;font-size:32px;color:var(--green);line-height:1}
+.hero-stat-l{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+
+/* ── EMPLOYEES ── */
+.section{padding:100px 40px;max-width:1200px;margin:0 auto}
+.section-header{margin-bottom:60px}
+.section-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.section-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,48px);line-height:1.15}
+.emp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--b1)}
+.emp-card{background:var(--bg);padding:48px 40px;position:relative;overflow:hidden;transition:background .3s}
+.emp-card:hover{background:var(--s3)}
+.emp-accent{position:absolute;top:0;left:0;right:0;height:2px}
+.emp-num{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:20px}
+.emp-name{font-family:'DM Serif Display',serif;font-size:28px;line-height:1.2;margin-bottom:8px}
+.emp-role{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:20px}
+.emp-desc{font-size:14px;color:var(--m2);line-height:1.7;margin-bottom:28px}
+.emp-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
+.emp-pill{font-size:10px;font-weight:600;letter-spacing:.5px;padding:5px 12px;border:1px solid}
+.emp-price{display:flex;align-items:baseline;gap:8px;margin-bottom:20px}
+.emp-price-n{font-family:'DM Serif Display',serif;font-size:26px}
+.emp-price-s{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+.emp-link{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:10px 22px;border:1px solid;transition:all .2s}
+
+/* Social */
+.emp-social .emp-accent{background:var(--acc)}
+.emp-social .emp-role{color:var(--acc)}
+.emp-social .emp-pill{border-color:var(--acb);color:var(--acc);background:var(--acm)}
+.emp-social .emp-link{border-color:var(--acb);color:var(--acc)}
+.emp-social .emp-link:hover{background:var(--acm)}
+
+/* Ads */
+.emp-ads .emp-accent{background:var(--gold)}
+.emp-ads .emp-role{color:var(--gold)}
+.emp-ads .emp-pill{border-color:rgba(196,122,26,.35);color:var(--gold);background:rgba(196,122,26,.08)}
+.emp-ads .emp-link{border-color:rgba(196,122,26,.35);color:var(--gold)}
+.emp-ads .emp-link:hover{background:rgba(196,122,26,.08)}
+
+/* Accounts */
+.emp-accounts .emp-accent{background:var(--violet)}
+.emp-accounts .emp-role{color:var(--violet)}
+.emp-accounts .emp-pill{border-color:rgba(124,82,212,.35);color:var(--violet);background:rgba(124,82,212,.08)}
+.emp-accounts .emp-link{border-color:rgba(124,82,212,.35);color:var(--violet)}
+.emp-accounts .emp-link:hover{background:rgba(124,82,212,.08)}
+
+/* Content */
+.emp-content .emp-accent{background:var(--green)}
+.emp-content .emp-role{color:var(--green)}
+.emp-content .emp-pill{border-color:var(--gb);color:var(--green);background:var(--gm)}
+.emp-content .emp-link{border-color:var(--gb);color:var(--green)}
+.emp-content .emp-link:hover{background:var(--gm)}
+
+/* ── COST COMPARE ── */
+.cost-section{background:var(--s1);border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);padding:100px 40px}
+.cost-inner{max-width:1200px;margin:0 auto}
+.cost-grid{display:grid;grid-template-columns:1fr 1px 1fr;gap:0;margin-top:60px}
+.cost-divider{background:var(--b2)}
+.cost-side{padding:40px}
+.cost-side-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:28px}
+.cost-side-label.bad{color:var(--pink)}
+.cost-side-label.good{color:var(--green)}
+.cost-row{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--b1);font-size:14px}
+.cost-row:last-of-type{border-bottom:none}
+.cost-role{color:var(--m2)}
+.cost-amt.bad{color:var(--ink)}
+.cost-amt.good{color:var(--green)}
+.cost-total{display:flex;justify-content:space-between;padding:20px 0;margin-top:12px;border-top:2px solid var(--b2)}
+.cost-total-l{font-weight:700;font-size:13px;letter-spacing:.5px}
+.cost-total-n{font-family:'DM Serif Display',serif;font-size:28px}
+.cost-total-n.bad{color:var(--pink)}
+.cost-total-n.good{color:var(--green)}
+.cost-note{font-size:11px;color:var(--dim);margin-top:10px}
+
+/* ── BLOG STRIP ── */
+.blog-section{padding:100px 40px;max-width:1200px;margin:0 auto}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--b1);margin-top:48px}
+.blog-card{background:var(--bg);padding:32px;transition:background .3s;cursor:pointer}
+.blog-card:hover{background:var(--s3)}
+.blog-card-num{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:12px}
+.blog-card-title{font-family:'DM Serif Display',serif;font-size:19px;line-height:1.35;margin-bottom:12px;color:var(--ink)}
+.blog-card-desc{font-size:13px;color:var(--m2);line-height:1.6;margin-bottom:20px}
+.blog-card-link{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green)}
+
+/* ── FOOTER ── */
+footer{background:var(--s1);border-top:1px solid var(--b1);padding:48px 40px;display:flex;justify-content:space-between;align-items:center;flex-wrap:gap}
+.ft-brand{font-family:'DM Serif Display',serif;font-size:22px;color:var(--green)}
+.ft-links{display:flex;gap:28px;flex-wrap:wrap}
+.ft-links a{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m1);transition:color .2s}
+.ft-links a:hover{color:var(--ink)}
+.ft-note{font-size:11px;color:var(--dim);margin-top:20px;text-align:center;width:100%}
+
+@media(max-width:768px){
+  .hero h1{font-size:36px}
+  .emp-grid{grid-template-columns:1fr}
+  .cost-grid{grid-template-columns:1fr;grid-template-rows:auto}
+  .cost-divider{display:none}
+  .blog-grid{grid-template-columns:1fr}
+  .nl a{padding:0 12px;font-size:9px}
+  .hero-stat{flex-direction:column}
+  .hero-stat-item{border-right:none;border-bottom:1px solid var(--b2)}
+  .hero-stat-item:last-child{border-bottom:none}
+  footer{flex-direction:column;gap:20px;text-align:center}
+}
+
+/* ── INDEX/BLOG CONTACT FORM ── */
+.contact-section{padding:100px 40px;background:var(--s1);border-top:1px solid var(--b1)}
+.contact-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.ci-left .ci-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.ci-left .ci-title{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,42px);line-height:1.2;margin-bottom:20px}
+.ci-left .ci-sub{font-size:14px;color:var(--m2);line-height:1.75;margin-bottom:32px}
+.ci-perks{display:flex;flex-direction:column;gap:12px}
+.ci-perk{display:flex;align-items:flex-start;gap:12px;font-size:13px;color:var(--m2)}
+.ci-perk-dot{width:6px;height:6px;border-radius:50%;background:var(--green);flex-shrink:0;margin-top:7px}
+.ci-form{background:var(--bg);border:1px solid var(--b2);padding:36px;position:relative}
+.ci-form::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green)}
+.ci-form-title{font-family:'DM Serif Display',serif;font-size:18px;margin-bottom:24px;line-height:1.3}
+.cif-grid{display:flex;flex-direction:column;gap:14px}
+.cif-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.cif-field{display:flex;flex-direction:column;gap:5px}
+.cif-field.full{grid-column:1/-1}
+.cif-field label{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);transition:color .2s}
+.cif-field:focus-within label{color:var(--green)}
+.cif-field input,.cif-field select{background:var(--s1);border:1px solid var(--b3);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:13px;padding:11px 14px;outline:none;transition:border-color .2s,box-shadow .2s;width:100%}
+.cif-field input::placeholder{color:var(--m1)}
+.cif-field input:focus,.cif-field select:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--gm)}
+.cif-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235c5a55'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer;appearance:none}
+.cif-field select option{background:var(--s2)}
+.cif-submit{width:100%;background:var(--green);color:#060608;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:15px;border:none;cursor:pointer;margin-top:4px;position:relative;overflow:hidden;transition:opacity .2s}
+.cif-submit:hover{opacity:.85}
+.cif-submit .cs-text{display:block;transition:opacity .3s,transform .3s}
+.cif-submit .cs-loader{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.cif-submit.loading .cs-text{opacity:0;transform:translateY(-6px)}
+.cif-submit.loading .cs-loader{opacity:1}
+.cs-dot{width:6px;height:6px;border-radius:50%;background:#060608;margin:0 3px;animation:cs-b .6s ease-in-out infinite}
+.cs-dot:nth-child(2){animation-delay:.1s}.cs-dot:nth-child(3){animation-delay:.2s}
+@keyframes cs-b{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+.cif-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:20px 0;gap:12px}
+.cif-success-icon{width:48px;height:48px;border-radius:50%;border:2px solid var(--green);display:flex;align-items:center;justify-content:center;animation:cif-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes cif-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.cif-success-title{font-family:'DM Serif Display',serif;font-size:18px}
+.cif-success-sub{font-size:12px;color:var(--m2);max-width:260px}
+.cif-privacy{font-size:10px;color:var(--dim);text-align:center;margin-top:14px;letter-spacing:.3px}
+@media(max-width:768px){
+  .contact-inner{grid-template-columns:1fr;gap:40px}
+  .cif-row{grid-template-columns:1fr}
+}
+
+/* ── MOBILE NAV ── */
+.nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 20px;cursor:pointer;border-left:1px solid var(--b1);height:100%;background:none;border-top:none;border-right:none;border-bottom:none;margin-left:auto}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav-drawer{display:none;flex-direction:column;background:rgba(6,6,8,.98);border-bottom:1px solid var(--b1);padding:0;max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);position:sticky;top:var(--nav-h);z-index:499}
+.mobile-nav-drawer.open{max-height:400px}
+.mobile-nav-drawer a{display:flex;align-items:center;padding:14px 24px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m2);border-bottom:1px solid var(--b1);transition:color .2s,background .2s}
+.mobile-nav-drawer a:hover,.mobile-nav-drawer a.here{color:var(--ink);background:var(--s1)}
+.mobile-nav-drawer a:last-child{border-bottom:none;background:var(--acc);color:#fff;justify-content:center}
+@media(max-width:768px){
+  .nl,.n-cta{display:none!important}
+  .nav-hamburger{display:flex}
+  .mobile-nav-drawer{display:flex}
+  .nb{min-width:unset}
+}
+
+@media(max-width:768px){
+  .hero h1{font-size:clamp(32px,9vw,52px)!important}
+  .hero-stat{flex-direction:column!important;width:100%!important}
+  .hero-stat-item{border-right:none!important;border-bottom:1px solid var(--b2)!important}
+  .hero-stat-item:last-child{border-bottom:none!important}
+  .emp-grid{grid-template-columns:1fr!important;gap:1px!important}
+  .emp-card{padding:32px 24px!important}
+  .cost-grid{grid-template-columns:1fr!important}
+  .cost-divider{display:none!important}
+  .cost-side{padding:24px!important}
+  .blog-grid{grid-template-columns:1fr!important}
+  .contact-inner{grid-template-columns:1fr!important;gap:32px!important}
+  .cif-row{grid-template-columns:1fr!important}
+  .ci-form{padding:24px!important}
+  footer{flex-direction:column!important;gap:20px!important}
+  .ft-links{flex-wrap:wrap!important;gap:14px!important}
+  section,.section{padding:60px 20px!important}
+  .section-header{margin-bottom:32px!important}
+  .cost-section,.blog-section{padding:60px 20px!important}
+  .hero{padding:48px 20px 60px!important}
+}
+
+/* ── Hamburger drawer fix: always flex, hidden via max-height ── */
+@media(max-width:768px){
+  .mobile-nav-drawer{display:flex!important;pointer-events:none}
+  .mobile-nav-drawer.open{pointer-events:auto}
+  .blog-mobile-drawer{display:flex!important;pointer-events:none}
+  .blog-mobile-drawer.open{pointer-events:auto}
+}
+</style>
+</head>
+<body>
+<div id="pb"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nb"><span class="nb-n">MAMA</span><span class="nb-s">AI Department</span></a>
+  <div class="nl">
+    <a href="index.html" class="here">Home</a>
+    <a href="social.html">Social</a>
+    <a href="ads.html">Ads</a>
+    <a href="accounts.html">Accounts</a>
+    <a href="content.html">Content</a>
+    <a href="blog.html">Blog</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="n-cta"><a href="#employees">Meet the Team →</a></div>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <a href="index.html" class="here">Home</a>
+  <a href="social.html">Social</a>
+  <a href="ads.html">Ads</a>
+  <a href="accounts.html">Accounts</a>
+  <a href="content.html">Content</a>
+  <a href="blog.html">Blog</a>
+  <a href="#contact">Contact</a>
+  <a href="https://getmama.online">Deploy · ₹44,999 →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-tag"><span class="hero-dot"></span>AI-Powered · Made for Indian SMEs</div>
+  <h1>Your AI Department<br>is <em>Open for Business.</em></h1>
+  <p class="hero-sub">Replace 4 full-time employees with MAMA's AI workforce. One-time ₹44,999. No salaries. No excuses. Runs every day at 8 AM IST.</p>
+  <div class="hero-ctas">
+    <a href="#employees" class="btn-primary">Meet Your AI Team →</a>
+    <a href="blog.html" class="btn-ghost">Read the Blog</a>
+  </div>
+  <div class="hero-stat">
+    <div class="hero-stat-item">
+      <div class="hero-stat-n">₹44,999</div>
+      <div class="hero-stat-l">One-Time Cost</div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-n">4</div>
+      <div class="hero-stat-l">AI Employees</div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-n">₹0</div>
+      <div class="hero-stat-l">Monthly Fee</div>
+    </div>
+    <div class="hero-stat-item">
+      <div class="hero-stat-n">8 AM</div>
+      <div class="hero-stat-l">Daily IST Delivery</div>
+    </div>
+  </div>
+</section>
+
+<!-- EMPLOYEES -->
+<div id="employees" style="padding:100px 40px 0;max-width:1200px;margin:0 auto">
+  <div class="section-header">
+    <div class="section-label">The Team · 4 AI Employees</div>
+    <h2 class="section-title">Your department,<br>fully automated.</h2>
+  </div>
+</div>
+<div style="max-width:1200px;margin:0 auto;padding:0 40px 100px">
+  <div class="emp-grid">
+
+    <!-- Social -->
+    <div class="emp-card emp-social">
+      <div class="emp-accent"></div>
+      <div class="emp-num">EMP-001</div>
+      <div class="emp-name">Social Manager</div>
+      <div class="emp-role">AI Social Media Manager</div>
+      <div class="emp-desc">Posts branded content daily to Instagram, Facebook, Pinterest & Telegram at 8 AM IST — forever. No briefs, no delays, no ghosting.</div>
+      <div class="emp-pills">
+        <span class="emp-pill">Instagram</span>
+        <span class="emp-pill">Facebook</span>
+        <span class="emp-pill">Pinterest</span>
+        <span class="emp-pill">Telegram</span>
+      </div>
+      <div class="emp-price"><span class="emp-price-n">₹14,999</span><span class="emp-price-s">One-Time</span></div>
+      <a href="social.html" class="emp-link">View Details →</a>
+    </div>
+
+    <!-- Ads -->
+    <div class="emp-card emp-ads">
+      <div class="emp-accent"></div>
+      <div class="emp-num">EMP-002</div>
+      <div class="emp-name">Ads Manager</div>
+      <div class="emp-role">AI Ads Specialist</div>
+      <div class="emp-desc">Runs Meta & Google campaigns autonomously. A/B tests creatives, kills underperformers, scales winners — zero logins required from you.</div>
+      <div class="emp-pills">
+        <span class="emp-pill">Meta Ads</span>
+        <span class="emp-pill">Google Ads</span>
+        <span class="emp-pill">A/B Testing</span>
+        <span class="emp-pill">Auto-Scale</span>
+      </div>
+      <div class="emp-price"><span class="emp-price-n">₹14,999</span><span class="emp-price-s">One-Time</span></div>
+      <a href="ads.html" class="emp-link">View Details →</a>
+    </div>
+
+    <!-- Accounts -->
+    <div class="emp-card emp-accounts">
+      <div class="emp-accent"></div>
+      <div class="emp-num">EMP-003</div>
+      <div class="emp-name">Accounts Executive</div>
+      <div class="emp-role">AI Accounts Manager</div>
+      <div class="emp-desc">Reads your Google Sheet, generates GST-compliant PDFs, emails clients & logs everything — 60–80 invoices in 4 minutes daily.</div>
+      <div class="emp-pills">
+        <span class="emp-pill">GST Invoicing</span>
+        <span class="emp-pill">Auto-Email</span>
+        <span class="emp-pill">Google Sheets</span>
+        <span class="emp-pill">PDF Export</span>
+      </div>
+      <div class="emp-price"><span class="emp-price-n">₹14,999</span><span class="emp-price-s">One-Time</span></div>
+      <a href="accounts.html" class="emp-link">View Details →</a>
+    </div>
+
+    <!-- Content -->
+    <div class="emp-card emp-content">
+      <div class="emp-accent"></div>
+      <div class="emp-num">EMP-004</div>
+      <div class="emp-name">Content Writer</div>
+      <div class="emp-role">AI SEO Content Writer</div>
+      <div class="emp-desc">Publishes 1 SEO blog post daily — keyword-researched, formatted, and uploaded straight to your website. 365 posts a year, zero writers needed.</div>
+      <div class="emp-pills">
+        <span class="emp-pill">SEO Blogs</span>
+        <span class="emp-pill">Daily Publish</span>
+        <span class="emp-pill">Keyword Research</span>
+        <span class="emp-pill">Auto-Upload</span>
+      </div>
+      <div class="emp-price"><span class="emp-price-n">₹14,999</span><span class="emp-price-s">One-Time</span></div>
+      <a href="content.html" class="emp-link">View Details →</a>
+    </div>
+
+  </div>
+  <!-- Suite CTA -->
+  <div style="border:1px solid var(--b2);padding:40px;margin-top:2px;background:var(--s1);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px">
+    <div>
+      <div style="font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:8px">Full Suite · All 4 Employees</div>
+      <div style="font-family:'DM Serif Display',serif;font-size:32px;color:var(--green)">₹44,999 <span style="font-size:14px;color:var(--dim);font-family:'DM Sans',sans-serif;font-weight:400">one-time · save ₹14,997</span></div>
+    </div>
+    <a href="https://getmama.online" style="background:var(--green);color:#060608;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 32px">Deploy Full Team →</a>
+  </div>
+</div>
+
+<!-- COST COMPARE -->
+<div class="cost-section">
+  <div class="cost-inner">
+    <div class="section-label" style="text-align:center">The Math · Why It's a No-Brainer</div>
+    <h2 class="section-title" style="text-align:center;margin-top:12px">Traditional team costs<br>₹98,000/month. MAMA costs ₹44,999 <em style="font-style:italic;color:var(--green)">once.</em></h2>
+    <div class="cost-grid">
+      <div class="cost-side">
+        <div class="cost-side-label bad">Traditional Hiring · Monthly</div>
+        <div class="cost-row"><span class="cost-role">Social Media Manager</span><span class="cost-amt bad">₹25,000/mo</span></div>
+        <div class="cost-row"><span class="cost-role">Ads Specialist</span><span class="cost-amt bad">₹30,000/mo</span></div>
+        <div class="cost-row"><span class="cost-role">Accounts Executive</span><span class="cost-amt bad">₹22,000/mo</span></div>
+        <div class="cost-row"><span class="cost-role">Content Writer</span><span class="cost-amt bad">₹21,000/mo</span></div>
+        <div class="cost-total"><span class="cost-total-l">Monthly Burn</span><span class="cost-total-n bad">₹98,000/mo</span></div>
+        <div class="cost-note">→ ₹11,76,000 per year, forever</div>
+      </div>
+      <div class="cost-divider"></div>
+      <div class="cost-side">
+        <div class="cost-side-label good">MAMA AI Department · One-Time</div>
+        <div class="cost-row"><span class="cost-role">AI Social Manager (EMP-001)</span><span class="cost-amt good">₹14,999</span></div>
+        <div class="cost-row"><span class="cost-role">AI Ads Manager (EMP-002)</span><span class="cost-amt good">₹14,999</span></div>
+        <div class="cost-row"><span class="cost-role">AI Accounts Executive (EMP-003)</span><span class="cost-amt good">₹14,999</span></div>
+        <div class="cost-row"><span class="cost-role">AI Content Writer (EMP-004)</span><span class="cost-amt good">₹14,999</span></div>
+        <div class="cost-total"><span class="cost-total-l">Total. Ever.</span><span class="cost-total-n good">₹44,999</span></div>
+        <div class="cost-note">→ Pays for itself in the first 2 weeks</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- BLOG -->
+<div class="blog-section">
+  <div class="section-header">
+    <div class="section-label">From the Blog · MAMA Insights</div>
+    <h2 class="section-title">AI automation, demystified<br>for Indian businesses.</h2>
+  </div>
+  <div class="blog-grid">
+    <a href="blog-1-sme-cost-ai-automation.html" class="blog-card">
+      <div class="blog-card-num">01</div>
+      <div class="blog-card-title">Why Indian SMEs Pay ₹98,000/Month for Work AI Does for ₹44,999 Once</div>
+      <div class="blog-card-desc">The real cost of a 4-person team destroying SME margins — and the permanent way out.</div>
+      <div class="blog-card-link">Read Article →</div>
+    </a>
+    <a href="blog-2-gst-invoicing-automation.html" class="blog-card">
+      <div class="blog-card-num">02</div>
+      <div class="blog-card-title">How We Cut GST Invoicing From 8 Hours to 4 Minutes Every Single Day</div>
+      <div class="blog-card-desc">A case study in accounts automation that changes how Indian SMEs think about admin work.</div>
+      <div class="blog-card-link">Read Article →</div>
+    </a>
+    <a href="blog-3-facebook-ads-case-study.html" class="blog-card">
+      <div class="blog-card-num">03</div>
+      <div class="blog-card-title">340 Leads. ₹2.4L Revenue. Zero Logins to Ads Manager.</div>
+      <div class="blog-card-desc">How an AI ads manager outperformed a human agency without a single manual intervention.</div>
+      <div class="blog-card-link">Read Article →</div>
+    </a>
+    <a href="blog-4-social-media-manager.html" class="blog-card">
+      <div class="blog-card-num">04</div>
+      <div class="blog-card-title">Stop Hiring Social Media Managers. Here's What Smart Brands Do Instead.</div>
+      <div class="blog-card-desc">The hidden costs of human social media management and why AI wins every time.</div>
+      <div class="blog-card-link">Read Article →</div>
+    </a>
+    <a href="blog-5-365-seo-blogs.html" class="blog-card">
+      <div class="blog-card-num">05</div>
+      <div class="blog-card-title">How to Publish 365 SEO Blog Posts a Year Without Hiring a Single Writer</div>
+      <div class="blog-card-desc">The content flywheel that runs itself — keyword research, writing and uploading, automated.</div>
+      <div class="blog-card-link">Read Article →</div>
+    </a>
+    <a href="blog.html" class="blog-card" style="display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;min-height:200px;border:1px dashed var(--b3);background:transparent">
+      <div style="font-family:'DM Serif Display',serif;font-size:22px;margin-bottom:8px">All Articles →</div>
+      <div style="font-size:11px;color:var(--dim)">Visit the full blog</div>
+    </a>
+  </div>
+</div>
+
+<!-- CONTACT / INQUIRY FORM -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="ci-left">
+      <div class="ci-label">Get Started · Free Consultation</div>
+      <h2 class="ci-title">Deploy your AI team.<br>We'll handle the rest.</h2>
+      <p class="ci-sub">Fill out the form and our team will reach out within 24 hours to walk you through deployment, answer questions, and get you live in 72 hours.</p>
+      <div class="ci-perks">
+        <div class="ci-perk"><span class="ci-perk-dot"></span><span>One-time ₹44,999 — no monthly fees, ever</span></div>
+        <div class="ci-perk"><span class="ci-perk-dot"></span><span>4 AI employees deployed in 48–72 hours</span></div>
+        <div class="ci-perk"><span class="ci-perk-dot"></span><span>Dedicated support during onboarding</span></div>
+        <div class="ci-perk"><span class="ci-perk-dot"></span><span>Works with your existing tools — Sheets, Tally, Meta, WordPress</span></div>
+      </div>
+    </div>
+    <div class="ci-form">
+      <div class="ci-form-title">Tell us about your business</div>
+      <form class="cif-grid" id="indexContactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New MAMA Enquiry — Full Suite">
+        <div class="cif-row">
+          <div class="cif-field">
+            <label>Your Name</label>
+            <input type="text" name="name" placeholder="Ravi Kumar" required>
+          </div>
+          <div class="cif-field">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+        <div class="cif-field">
+          <label>Business / Brand Name</label>
+          <input type="text" name="business" placeholder="Your company name" required>
+        </div>
+        <div class="cif-field">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@business.com" required>
+        </div>
+        <div class="cif-field">
+          <label>Which AI employees do you need?</label>
+          <select name="departments">
+            <option value="">Select an option…</option>
+            <option value="Full Suite (All 4)">Full Suite — All 4 Employees · ₹44,999</option>
+            <option value="Social Manager">Social Manager only · ₹14,999</option>
+            <option value="Ads Manager">Ads Manager only · ₹14,999</option>
+            <option value="Accounts Executive">Accounts Executive only · ₹14,999</option>
+            <option value="Content Writer">Content Writer only · ₹14,999</option>
+          </select>
+        </div>
+        <div class="cif-field">
+          <label>Monthly revenue range (optional)</label>
+          <select name="revenue">
+            <option value="">Prefer not to say</option>
+            <option value="Under ₹5L">Under ₹5 lakh/month</option>
+            <option value="₹5L–₹20L">₹5L – ₹20L/month</option>
+            <option value="₹20L–₹1Cr">₹20L – ₹1 Cr/month</option>
+            <option value="Above ₹1Cr">Above ₹1 Cr/month</option>
+          </select>
+        </div>
+        <div class="cif-success" id="indexContactSuccess">
+          <div class="cif-success-icon">
+            <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8" stroke="#b8f542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="cif-success-title">We'll call you within 24 hours.</div>
+          <div class="cif-success-sub">Our team will walk you through everything and get you deployed in 72 hours.</div>
+        </div>
+        <button type="submit" class="cif-submit" id="indexContactSubmit">
+          <span class="cs-text">Send Enquiry · Deploy in 72 Hours →</span>
+          <span class="cs-loader"><span class="cs-dot"></span><span class="cs-dot"></span><span class="cs-dot"></span></span>
+        </button>
+      </form>
+      <div class="cif-privacy">🔒 We never share your details. No spam, ever.</div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer style="background:var(--s1);border-top:1px solid var(--b1);padding:48px 40px">
+  <div style="max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px">
+    <div>
+      <div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--green);margin-bottom:6px">MAMA</div>
+      <div style="font-size:11px;color:var(--dim)">AI Department for Indian SMEs</div>
+    </div>
+    <div class="ft-links">
+      <a href="index.html">Home</a>
+      <a href="social.html">Social</a>
+      <a href="ads.html">Ads</a>
+      <a href="accounts.html">Accounts</a>
+      <a href="content.html">Content</a>
+      <a href="blog.html">Blog</a>
+      <a href="https://getmama.online">Get MAMA</a>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:24px auto 0;padding-top:24px;border-top:1px solid var(--b1);font-size:11px;color:var(--dim)">© 2025 MAMA · AI Department for Indian SMEs · All rights reserved</div>
+</footer>
+
+<script>
+const pb = document.getElementById('pb');
+window.addEventListener('scroll', () => {
+  const s = document.documentElement;
+  const pct = (s.scrollTop / (s.scrollHeight - s.clientHeight)) * 100;
+  pb.style.width = pct + '%';
+});
+</script>
+<script>
+// Index contact form
+(function(){
+  var form=document.getElementById('indexContactForm');
+  var btn=document.getElementById('indexContactSubmit');
+  var success=document.getElementById('indexContactSuccess');
+  if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    btn.classList.add('loading');
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        btn.classList.remove('loading');
+        if(r.ok){
+          form.querySelectorAll('.cif-row,.cif-field').forEach(function(el){el.style.display='none';});
+          success.style.display='flex';
+          btn.style.display='none';
+          document.querySelector('.cif-privacy').style.display='none';
+        } else { btn.querySelector('.cs-text').textContent='Error — Try Again'; }
+      }).catch(function(){ btn.classList.remove('loading'); btn.querySelector('.cs-text').textContent='Error — Try Again'; });
+  });
+})();
+</script>
+<script>
+// ── Mobile hamburger ──
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drawer.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Close on any drawer link tap
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  // Close on outside tap
+  document.addEventListener('click', function(e){
+    if (!btn.contains(e.target) && !drawer.contains(e.target)){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+</body>
+</html>

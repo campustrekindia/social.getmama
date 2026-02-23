@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — AI Automation for Indian SMEs | MAMA</title>
+<meta name="description" content="Insights on AI automation, GST invoicing, social media, and content marketing for Indian small businesses. Read the MAMA blog.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060608;--s1:#08080a;--s2:#0d0d0f;--s3:#111115;
+  --b1:#16161a;--b2:#1e1e24;--b3:#28282f;
+  --ink:#eeeae3;--m1:#5c5a55;--m2:#9e9b94;--dim:#2e2e38;
+  --green:#b8f542;--gb:rgba(184,245,66,.22);--gm:rgba(184,245,66,.08);
+  --acc:#0ea5a0;--acb:rgba(14,165,160,.3);--acm:rgba(14,165,160,.08);
+  --nav-h:60px;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--b3);border-radius:2px}
+#pb{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--green);z-index:9999;transition:width .1s}
+#nav{position:sticky;top:0;z-index:500;background:rgba(6,6,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1);height:var(--nav-h);display:flex;align-items:stretch}
+.nb{padding:0 28px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--b1);gap:2px;min-width:120px}
+.nb-n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--green);line-height:1}
+.nb-s{font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--dim)}
+.nl{display:flex;flex:1;align-items:stretch}
+.nl a{display:flex;align-items:center;padding:0 20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--m1);transition:color .2s;border-bottom:2px solid transparent}
+.nl a:hover{color:var(--ink)}
+.nl a.here{color:var(--green);border-bottom-color:var(--green)}
+.n-cta{margin-left:auto;padding:0 24px;display:flex;align-items:center;border-left:1px solid var(--b1)}
+.n-cta a{background:var(--green);color:#060608;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:9px 20px;transition:opacity .2s;white-space:nowrap}
+.n-cta a:hover{opacity:.85}
+
+/* ── BLOG HEADER ── */
+.blog-hero{padding:80px 40px 60px;border-bottom:1px solid var(--b1);position:relative;overflow:hidden}
+.blog-hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 60% 80% at 100% 0%,rgba(184,245,66,.05) 0%,transparent 60%);pointer-events:none}
+.blog-hero-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+.blog-hero-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:16px}
+.blog-hero-title{font-family:'DM Serif Display',serif;font-size:clamp(36px,5vw,64px);line-height:1.1;max-width:700px;margin-bottom:20px}
+.blog-hero-sub{font-size:16px;color:var(--m2);max-width:520px;line-height:1.65}
+
+/* ── FEATURED POST ── */
+.featured-wrap{padding:60px 40px 0;max-width:1200px;margin:0 auto}
+.featured-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:20px}
+.featured-card{display:grid;grid-template-columns:1fr 1fr;gap:0;background:var(--s1);border:1px solid var(--b2);transition:background .3s}
+.featured-card:hover{background:var(--s2)}
+.featured-left{padding:48px;border-right:1px solid var(--b2);display:flex;flex-direction:column;justify-content:space-between}
+.featured-num{font-size:10px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--green);margin-bottom:16px}
+.featured-title{font-family:'DM Serif Display',serif;font-size:clamp(24px,3vw,38px);line-height:1.2;margin-bottom:20px}
+.featured-desc{font-size:14px;color:var(--m2);line-height:1.7;margin-bottom:32px}
+.featured-link{display:inline-flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);border:1px solid var(--gb);padding:10px 22px;width:fit-content;transition:background .2s}
+.featured-link:hover{background:var(--gm)}
+.featured-right{padding:48px;display:flex;flex-direction:column;gap:6px;justify-content:center}
+.featured-stat{display:flex;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--b1)}
+.featured-stat:last-child{border-bottom:none}
+.featured-stat-n{font-family:'DM Serif Display',serif;font-size:26px;color:var(--green);min-width:80px}
+.featured-stat-l{font-size:12px;color:var(--m2)}
+
+/* ── POSTS GRID ── */
+.posts-section{padding:60px 40px 100px;max-width:1200px;margin:0 auto}
+.posts-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:20px}
+.posts-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--b1)}
+.post-card{background:var(--bg);padding:36px 32px;transition:background .3s;display:flex;flex-direction:column}
+.post-card:hover{background:var(--s3)}
+.post-num{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.post-tag{display:inline-block;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:4px 10px;margin-bottom:16px}
+.post-title{font-family:'DM Serif Display',serif;font-size:20px;line-height:1.35;margin-bottom:12px;flex:1}
+.post-desc{font-size:13px;color:var(--m2);line-height:1.65;margin-bottom:24px}
+.post-link{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--green);margin-top:auto}
+
+/* ── CTA BAR ── */
+.cta-bar{background:var(--s1);border-top:1px solid var(--b1);padding:60px 40px;text-align:center}
+.cta-bar-title{font-family:'DM Serif Display',serif;font-size:clamp(24px,4vw,42px);margin-bottom:14px}
+.cta-bar-sub{font-size:15px;color:var(--m2);margin-bottom:32px}
+
+/* footer */
+.footer-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:32px}
+.ft-links{display:flex;gap:28px;flex-wrap:wrap}
+.ft-links a{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m1);transition:color .2s}
+.ft-links a:hover{color:var(--ink)}
+
+@media(max-width:768px){
+  .featured-card{grid-template-columns:1fr}
+  .featured-right{border-top:1px solid var(--b2);border-right:none}
+  .posts-grid{grid-template-columns:1fr}
+  .nl a{padding:0 12px;font-size:9px}
+}
+
+/* ── BLOG CONTACT FORM ── */
+.blog-contact-section{padding:80px 40px;background:var(--s1);border-top:1px solid var(--b1)}
+.bcs-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.bcs-left .bcs-label{font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:14px}
+.bcs-left .bcs-title{font-family:'DM Serif Display',serif;font-size:clamp(26px,3vw,38px);line-height:1.2;margin-bottom:16px}
+.bcs-left .bcs-sub{font-size:14px;color:var(--m2);line-height:1.75}
+.bcs-form{background:var(--bg);border:1px solid var(--b2);padding:36px;position:relative}
+.bcs-form::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--green)}
+.bcf2-grid{display:flex;flex-direction:column;gap:12px}
+.bcf2-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bcf2-field{display:flex;flex-direction:column;gap:5px}
+.bcf2-field label{font-size:8px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);transition:color .2s}
+.bcf2-field:focus-within label{color:var(--green)}
+.bcf2-field input,.bcf2-field select{background:var(--s1);border:1px solid var(--b3);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:13px;padding:11px 14px;outline:none;transition:border-color .2s,box-shadow .2s;width:100%}
+.bcf2-field input::placeholder{color:var(--m1)}
+.bcf2-field input:focus,.bcf2-field select:focus{border-color:var(--green);box-shadow:0 0 0 3px var(--gm)}
+.bcf2-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235c5a55'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer;appearance:none}
+.bcf2-field select option{background:var(--s2)}
+.bcf2-submit{width:100%;background:var(--green);color:#060608;font-family:'DM Sans',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:15px;border:none;cursor:pointer;margin-top:6px;position:relative;overflow:hidden;transition:opacity .2s}
+.bcf2-submit:hover{opacity:.85}
+.bcf2-submit .b2s-text{display:block;transition:opacity .3s,transform .3s}
+.bcf2-submit .b2s-loader{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.bcf2-submit.loading .b2s-text{opacity:0;transform:translateY(-6px)}
+.bcf2-submit.loading .b2s-loader{opacity:1}
+.b2s-dot{width:6px;height:6px;border-radius:50%;background:#060608;margin:0 3px;animation:b2s-b .6s ease-in-out infinite}
+.b2s-dot:nth-child(2){animation-delay:.1s}.b2s-dot:nth-child(3){animation-delay:.2s}
+@keyframes b2s-b{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+.bcf2-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:20px 0;gap:12px}
+.bcf2-success-icon{width:48px;height:48px;border-radius:50%;border:2px solid var(--green);display:flex;align-items:center;justify-content:center;animation:bcf2-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes bcf2-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.bcf2-success-title{font-family:'DM Serif Display',serif;font-size:18px}
+.bcf2-success-sub{font-size:12px;color:var(--m2)}
+.bcf2-privacy{font-size:10px;color:var(--dim);text-align:center;margin-top:14px}
+@media(max-width:768px){.bcs-inner{grid-template-columns:1fr;gap:36px}.bcf2-row{grid-template-columns:1fr}}
+
+/* ── MOBILE NAV ── */
+.nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 20px;cursor:pointer;border-left:1px solid var(--b1);height:100%;background:none;border-top:none;border-right:none;border-bottom:none;margin-left:auto}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav-drawer{display:none;flex-direction:column;background:rgba(6,6,8,.98);border-bottom:1px solid var(--b1);padding:0;max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);position:sticky;top:var(--nav-h);z-index:499}
+.mobile-nav-drawer.open{max-height:400px}
+.mobile-nav-drawer a{display:flex;align-items:center;padding:14px 24px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m2);border-bottom:1px solid var(--b1);transition:color .2s,background .2s}
+.mobile-nav-drawer a:hover,.mobile-nav-drawer a.here{color:var(--ink);background:var(--s1)}
+.mobile-nav-drawer a:last-child{border-bottom:none;background:var(--acc);color:#fff;justify-content:center}
+@media(max-width:768px){
+  .nl,.n-cta{display:none!important}
+  .nav-hamburger{display:flex}
+  .mobile-nav-drawer{display:flex}
+  .nb{min-width:unset}
+}
+
+@media(max-width:768px){
+  .blog-hero{padding:48px 20px 40px!important}
+  .featured-card{grid-template-columns:1fr!important}
+  .featured-left{padding:28px!important;border-right:none!important;border-bottom:1px solid var(--b2)!important}
+  .featured-right{padding:28px!important}
+  .posts-grid{grid-template-columns:1fr!important}
+  .posts-section,.featured-wrap,.blog-section{padding:40px 20px!important}
+  .bcs-inner{grid-template-columns:1fr!important;gap:32px!important}
+  .bcf2-row{grid-template-columns:1fr!important}
+  .bcs-form{padding:24px!important}
+  .blog-contact-section{padding:48px 20px!important}
+  .cta-bar{padding:48px 20px!important}
+}
+
+/* ── Hamburger drawer fix: always flex, hidden via max-height ── */
+@media(max-width:768px){
+  .mobile-nav-drawer{display:flex!important;pointer-events:none}
+  .mobile-nav-drawer.open{pointer-events:auto}
+  .blog-mobile-drawer{display:flex!important;pointer-events:none}
+  .blog-mobile-drawer.open{pointer-events:auto}
+}
+</style>
+</head>
+<body>
+<div id="pb"></div>
+
+<nav id="nav">
+  <a href="index.html" class="nb"><span class="nb-n">MAMA</span><span class="nb-s">AI Department</span></a>
+  <div class="nl">
+    <a href="index.html">Home</a>
+    <a href="social.html">Social</a>
+    <a href="ads.html">Ads</a>
+    <a href="accounts.html">Accounts</a>
+    <a href="content.html">Content</a>
+    <a href="blog.html" class="here">Blog</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <div class="n-cta"><a href="https://getmama.online">Deploy · ₹44,999 →</a></div>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <a href="index.html">Home</a>
+  <a href="social.html">Social</a>
+  <a href="ads.html">Ads</a>
+  <a href="accounts.html">Accounts</a>
+  <a href="content.html">Content</a>
+  <a href="blog.html" class="here">Blog</a>
+  <a href="#contact">Contact</a>
+  <a href="https://getmama.online">Deploy · ₹44,999 →</a>
+</div>
+
+<!-- BLOG HEADER -->
+<div class="blog-hero">
+  <div class="blog-hero-bg"></div>
+  <div class="blog-hero-inner">
+    <div class="blog-hero-label">MAMA Blog · AI Automation Insights</div>
+    <h1 class="blog-hero-title">Smarter business,<br>built in India.</h1>
+    <p class="blog-hero-sub">Case studies, cost breakdowns, and practical guides on replacing expensive staff with AI that works 365 days a year.</p>
+  </div>
+</div>
+
+<!-- FEATURED POST -->
+<div class="featured-wrap">
+  <div class="featured-label">Featured Article</div>
+  <a href="blog-1-sme-cost-ai-automation.html" class="featured-card">
+    <div class="featured-left">
+      <div>
+        <div class="featured-num">01 · Must Read</div>
+        <div class="featured-title">Why Indian SMEs Pay ₹98,000/Month for Work AI Does for ₹44,999 Once</div>
+        <div class="featured-desc">The real cost of a 4-person team — social media manager, ads specialist, accountant, content writer — is destroying SME margins. There is now a smarter, permanent way out.</div>
+        <span class="featured-link">Read Full Article →</span>
+      </div>
+    </div>
+    <div class="featured-right">
+      <div class="featured-stat"><span class="featured-stat-n">₹98,000</span><span class="featured-stat-l">Monthly cost of traditional 4-person team</span></div>
+      <div class="featured-stat"><span class="featured-stat-n">₹44,999</span><span class="featured-stat-l">One-time cost of the full MAMA suite</span></div>
+      <div class="featured-stat"><span class="featured-stat-n">11.2×</span><span class="featured-stat-l">Return on investment in the first year alone</span></div>
+    </div>
+  </a>
+</div>
+
+<!-- ALL POSTS -->
+<div class="posts-section">
+  <div class="posts-label">All Articles · 5 Published</div>
+  <div class="posts-grid">
+
+    <a href="blog-2-gst-invoicing-automation.html" class="post-card">
+      <div class="post-num">02</div>
+      <div class="post-tag">Accounts</div>
+      <div class="post-title">How We Cut GST Invoicing From 8 Hours to 4 Minutes Every Single Day</div>
+      <div class="post-desc">A detailed walkthrough of automating India's most painful back-office task — GST-compliant PDF generation, client emails, and payment logging.</div>
+      <div class="post-link">Read Article →</div>
+    </a>
+
+    <a href="blog-3-facebook-ads-case-study.html" class="post-card">
+      <div class="post-num">03</div>
+      <div class="post-tag">Ads</div>
+      <div class="post-title">340 Leads. ₹2.4L Revenue. Zero Logins to Ads Manager.</div>
+      <div class="post-desc">How an Indian brand generated 340 qualified leads and ₹2.4 lakh in revenue using MAMA's AI ads manager — without touching the dashboard once.</div>
+      <div class="post-link">Read Article →</div>
+    </a>
+
+    <a href="blog-4-social-media-manager.html" class="post-card">
+      <div class="post-num">04</div>
+      <div class="post-tag">Social Media</div>
+      <div class="post-title">Stop Hiring Social Media Managers. Here's What Smart Indian Brands Do Instead.</div>
+      <div class="post-desc">The hidden costs of human social media management — missed posts, inconsistent branding, and high turnover — and how AI eliminates all three.</div>
+      <div class="post-link">Read Article →</div>
+    </a>
+
+    <a href="blog-5-365-seo-blogs.html" class="post-card">
+      <div class="post-num">05</div>
+      <div class="post-tag">Content</div>
+      <div class="post-title">How to Publish 365 SEO Blog Posts a Year Without Hiring a Single Writer</div>
+      <div class="post-desc">The content flywheel that runs itself — keyword research, writing, formatting, and direct upload to your website, automated daily.</div>
+      <div class="post-link">Read Article →</div>
+    </a>
+
+    <a href="blog-1-sme-cost-ai-automation.html" class="post-card">
+      <div class="post-num">01</div>
+      <div class="post-tag">AI Strategy</div>
+      <div class="post-title">Why Indian SMEs Pay ₹98,000/Month for Work AI Does for ₹44,999 Once</div>
+      <div class="post-desc">The complete cost breakdown of a traditional 4-person operations team versus MAMA's AI department — and why the math is impossible to ignore.</div>
+      <div class="post-link">Read Article →</div>
+    </a>
+
+    <div class="post-card" style="justify-content:center;align-items:center;text-align:center;border:1px dashed var(--b3);background:transparent;cursor:default">
+      <div style="font-size:9px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--dim);margin-bottom:12px">Coming Soon</div>
+      <div style="font-family:'DM Serif Display',serif;font-size:18px;color:var(--m2);line-height:1.4">More case studies & automation guides dropping soon.</div>
+    </div>
+
+  </div>
+</div>
+
+<!-- BLOG CONTACT -->
+<section class="blog-contact-section" id="contact">
+  <div class="bcs-inner">
+    <div class="bcs-left">
+      <div class="bcs-label">Free Consultation · No Obligation</div>
+      <h2 class="bcs-title">Ready to automate your<br>business operations?</h2>
+      <p class="bcs-sub">Our team will call you within 24 hours, understand your requirements, and deploy your AI department in 48–72 hours — all for a one-time ₹44,999.</p>
+    </div>
+    <div class="bcs-form">
+      <form class="bcf2-grid" id="blogContactForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <input type="hidden" name="_subject" value="New MAMA Enquiry — Blog Page">
+        <div class="bcf2-row">
+          <div class="bcf2-field">
+            <label>Your Name</label>
+            <input type="text" name="name" placeholder="Ravi Kumar" required>
+          </div>
+          <div class="bcf2-field">
+            <label>Phone Number</label>
+            <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+          </div>
+        </div>
+        <div class="bcf2-field">
+          <label>Business Name</label>
+          <input type="text" name="business" placeholder="Your company name" required>
+        </div>
+        <div class="bcf2-field">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@business.com" required>
+        </div>
+        <div class="bcf2-field">
+          <label>What do you need help with?</label>
+          <select name="need">
+            <option value="">Select a department…</option>
+            <option value="Full Suite">Full Suite — All 4 Departments · ₹44,999</option>
+            <option value="Social Media">Social Media Manager · ₹14,999</option>
+            <option value="Ads">Ads Manager · ₹14,999</option>
+            <option value="Accounts">Accounts Executive · ₹14,999</option>
+            <option value="Content">Content Writer · ₹14,999</option>
+          </select>
+        </div>
+        <div class="bcf2-success" id="blogContactSuccess">
+          <div class="bcf2-success-icon">
+            <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8" stroke="#b8f542" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="bcf2-success-title">We'll call you within 24 hours.</div>
+          <div class="bcf2-success-sub">Expect a call from our team to begin your deployment.</div>
+        </div>
+        <button type="submit" class="bcf2-submit" id="blogContactSubmit">
+          <span class="b2s-text">Get a Free Consultation →</span>
+          <span class="b2s-loader"><span class="b2s-dot"></span><span class="b2s-dot"></span><span class="b2s-dot"></span></span>
+        </button>
+      </form>
+      <div class="bcf2-privacy">🔒 We never share your details. No spam, ever.</div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAR -->
+<div class="cta-bar">
+  <h2 class="cta-bar-title">Ready to automate your business?</h2>
+  <p class="cta-bar-sub">Deploy MAMA's 4 AI employees today. One-time ₹44,999. No monthly fees, ever.</p>
+  <a href="https://getmama.online" style="display:inline-block;background:var(--green);color:#060608;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 36px">Deploy Full Team · ₹44,999 →</a>
+</div>
+
+<!-- FOOTER -->
+<div style="background:var(--s1);border-top:1px solid var(--b1);padding:48px 40px">
+  <div class="footer-inner">
+    <div>
+      <div style="font-family:'DM Serif Display',serif;font-size:22px;color:var(--green);margin-bottom:6px">MAMA</div>
+      <div style="font-size:11px;color:var(--dim)">AI Department for Indian SMEs</div>
+    </div>
+    <div class="ft-links">
+      <a href="index.html">Home</a>
+      <a href="social.html">Social</a>
+      <a href="ads.html">Ads</a>
+      <a href="accounts.html">Accounts</a>
+      <a href="content.html">Content</a>
+      <a href="blog.html">Blog</a>
+      <a href="https://getmama.online">Get MAMA</a>
+    </div>
+  </div>
+  <div style="max-width:1200px;margin:24px auto 0;padding-top:24px;border-top:1px solid var(--b1);font-size:11px;color:var(--dim)">© 2025 MAMA · AI Department for Indian SMEs · All rights reserved</div>
+</div>
+
+<script>
+const pb = document.getElementById('pb');
+window.addEventListener('scroll', () => {
+  const s = document.documentElement;
+  const pct = (s.scrollTop / (s.scrollHeight - s.clientHeight)) * 100;
+  pb.style.width = pct + '%';
+});
+</script>
+<script>
+(function(){
+  var form=document.getElementById('blogContactForm');
+  var btn=document.getElementById('blogContactSubmit');
+  var success=document.getElementById('blogContactSuccess');
+  if(!form) return;
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    btn.classList.add('loading');
+    fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}})
+      .then(function(r){
+        btn.classList.remove('loading');
+        if(r.ok){
+          form.querySelectorAll('.bcf2-row,.bcf2-field').forEach(function(el){el.style.display='none';});
+          success.style.display='flex'; btn.style.display='none';
+          document.querySelector('.bcf2-privacy').style.display='none';
+        } else { btn.querySelector('.b2s-text').textContent='Error — Try Again'; }
+      }).catch(function(){ btn.classList.remove('loading'); btn.querySelector('.b2s-text').textContent='Error — Try Again'; });
+  });
+})();
+</script>
+<script>
+// ── Mobile hamburger ──
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drawer.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Close on any drawer link tap
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  // Close on outside tap
+  document.addEventListener('click', function(e){
+    if (!btn.contains(e.target) && !drawer.contains(e.target)){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+</body>
+</html>

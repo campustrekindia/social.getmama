@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Accounts Executive for Indian SMEs | MAMA EMP-003</title>
+<meta name="description" content="MAMA's AI Accounts Executive reads your Google Sheet, generates GST-compliant PDFs, emails clients & logs everything — 60–80 invoices in 4 minutes daily. ₹14,999 once.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#060608;--s1:#08080a;--s2:#0d0d0f;--b1:#16161a;--b2:#1e1e24;--b3:#28282f;
+  --ink:#eeeae3;--m1:#5c5a55;--m2:#9e9b94;--dim:#2e2e38;
+  --green:#b8f542;--gb:rgba(184,245,66,.22);
+  --acc:#7c52d4;--acb:rgba(124,82,212,.35);--acm:rgba(124,82,212,.08);--acd:rgba(124,82,212,.18);
+  --pink:#c4245a;--nav-h:60px;
+}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--nav-h)+16px)}
+body{background:var(--bg);color:var(--ink);font-family:'DM Sans',sans-serif;font-size:15px;line-height:1.75;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+::-webkit-scrollbar{width:3px}::-webkit-scrollbar-thumb{background:var(--b3);border-radius:2px}
+#pb{position:fixed;top:0;left:0;height:2px;width:0%;background:var(--acc);z-index:9999;transition:width .1s}
+#nav{position:sticky;top:0;z-index:500;background:rgba(6,6,8,.96);backdrop-filter:blur(14px);border-bottom:1px solid var(--b1);height:var(--nav-h);display:flex;align-items:stretch}
+.nb{padding:0 28px;display:flex;flex-direction:column;justify-content:center;border-right:1px solid var(--b1);gap:2px}
+.nb-n{font-family:'DM Serif Display',serif;font-size:20px;color:var(--green);line-height:1}
+.nb-s{font-size:7px;letter-spacing:3px;text-transform:uppercase;color:var(--dim)}
+.nl{display:flex;flex:1;align-items:stretch}
+.nl a{display:flex;align-items:center;padding:0 20px;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--m1);transition:color .2s;border-bottom:2px solid transparent}
+.nl a:hover{color:var(--ink)}.nl a.here{color:var(--acc);border-bottom-color:var(--acc)}
+.n-cta{margin-left:auto;padding:0 24px;display:flex;align-items:center;border-left:1px solid var(--b1)}
+.n-cta a{background:var(--acc);color:#fff;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:9px 20px;transition:opacity .2s;white-space:nowrap}
+.n-cta a:hover{opacity:.85}
+
+/* HERO */
+.hero{display:grid;grid-template-columns:1fr 1fr;min-height:calc(100vh - var(--nav-h));position:relative;overflow:hidden;border-bottom:1px solid var(--b1)}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse 65% 80% at 0% 50%,rgba(124,82,212,.07),transparent 65%);pointer-events:none}
+.hero-grid{position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px),repeating-linear-gradient(90deg,transparent,transparent 60px,rgba(255,255,255,.012) 60px,rgba(255,255,255,.012) 61px);pointer-events:none}
+.hero-left{padding:80px 60px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1;border-right:1px solid var(--b1)}
+.hero-right{padding:60px 50px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.h-emp{display:inline-flex;align-items:center;gap:10px;margin-bottom:28px}
+.h-dot{width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.h-badge{font-size:8px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 14px}
+.h-num{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+h1{font-family:'DM Serif Display',serif;font-size:clamp(30px,3.8vw,54px);line-height:1.06;color:var(--ink);margin-bottom:22px;letter-spacing:-.4px}
+h1 em{font-style:italic;color:var(--acc)}
+.hero-sub{font-size:15px;color:var(--m2);line-height:1.85;margin-bottom:40px;max-width:440px}
+.hero-actions{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:48px}
+.btn-p{background:var(--acc);color:#fff;font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:14px 28px;transition:opacity .2s;display:inline-block}.btn-p:hover{opacity:.85}
+.btn-g{border:1px solid var(--acb);color:var(--acc);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:13px 24px;transition:all .2s;display:inline-block}.btn-g:hover{background:var(--acm)}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap}
+.hm-item{display:flex;flex-direction:column;gap:3px}
+.hm-n{font-family:'DM Serif Display',serif;font-size:26px;color:var(--acc)}
+.hm-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* INVOICE WIDGET */
+.invoice-widget{width:100%;max-width:360px}
+.iw-card{background:var(--s2);border:1px solid var(--b2);overflow:hidden}
+.iw-header{padding:12px 16px;background:var(--s1);border-bottom:1px solid var(--b1);display:flex;align-items:center;gap:10px}
+.iw-title{font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);flex:1}
+.iw-status{display:flex;align-items:center;gap:5px;font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--acc)}
+.iw-status::before{content:'';width:5px;height:5px;background:var(--acc);border-radius:50%;animation:blink 1.8s infinite}
+.iw-progress{padding:14px 16px;border-bottom:1px solid var(--b1)}
+.iw-prog-label{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-bottom:8px;display:flex;justify-content:space-between}
+.iw-prog-label span{color:var(--acc)}
+.iw-bar{height:4px;background:var(--b1);border-radius:2px;overflow:hidden}
+.iw-bar-fill{height:100%;background:var(--acc);border-radius:2px;animation:progress 4s ease-in-out infinite alternate}
+@keyframes progress{0%{width:20%}100%{width:92%}}
+.iw-log{padding:4px 0}
+.iw-row{display:flex;align-items:center;gap:10px;padding:8px 16px;border-bottom:1px solid var(--b1)}
+.iw-row:last-child{border-bottom:none}
+.iw-check{width:16px;height:16px;border:1px solid var(--acb);border-radius:2px;background:var(--acm);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:9px;color:var(--acc)}
+.iw-client{font-size:11px;color:var(--ink);flex:1}
+.iw-amount{font-size:11px;color:var(--acc);white-space:nowrap;font-weight:600}
+.iw-type{font-size:8px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:2px 6px;border:1px solid;flex-shrink:0}
+.iw-type.b2b{color:var(--acc);border-color:var(--acb)}
+.iw-type.b2c{color:var(--m1);border-color:var(--b2)}
+.iw-footer{padding:12px 16px;background:rgba(124,82,212,.05);border-top:1px solid var(--b1);display:flex;align-items:center;justify-content:space-between}
+.iw-f-label{font-size:9px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+.iw-f-time{font-family:'DM Serif Display',serif;font-size:18px;color:var(--acc)}
+
+/* TICKER */
+.ticker{border-top:1px solid var(--b1);border-bottom:1px solid var(--b1);height:40px;overflow:hidden;position:relative}
+.ticker::before,.ticker::after{content:'';position:absolute;top:0;width:80px;height:100%;z-index:2}
+.ticker::before{left:0;background:linear-gradient(90deg,var(--bg),transparent)}
+.ticker::after{right:0;background:linear-gradient(-90deg,var(--bg),transparent)}
+.ticker-inner{display:flex;align-items:center;height:100%;animation:tick 32s linear infinite}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.tick-item{display:flex;align-items:center;gap:10px;padding:0 28px;white-space:nowrap;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim)}
+.tick-dot{width:3px;height:3px;background:var(--acc);border-radius:50%;flex-shrink:0}
+.tick-item span{color:var(--acc)}
+
+/* SECTIONS */
+.section{padding:80px 60px;border-bottom:1px solid var(--b1)}
+.section.dark{background:var(--s1)}
+.section-label{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:14px}
+.section-h{font-family:'DM Serif Display',serif;font-size:clamp(24px,3vw,40px);color:var(--ink);margin-bottom:16px;line-height:1.15;letter-spacing:-.3px}
+.section-sub{font-size:14px;color:var(--m2);max-width:520px;line-height:1.85}
+.section-header{margin-bottom:52px}
+
+/* WORKFLOW */
+.workflow-5{display:grid;grid-template-columns:1fr;gap:0}
+.wf-step{display:grid;grid-template-columns:60px 1fr;border-bottom:1px solid var(--b1)}
+.wf-step:last-child{border-bottom:none}
+.wf-left{padding:32px 0;display:flex;flex-direction:column;align-items:center;border-right:1px solid var(--b1)}
+.wf-n{font-family:'DM Serif Display',serif;font-size:32px;color:var(--b3);line-height:1;transition:color .3s}
+.wf-step:hover .wf-n{color:var(--acc)}
+.wf-ln{flex:1;width:1px;background:var(--b2);margin-top:10px}
+.wf-step:last-child .wf-ln{display:none}
+.wf-right{padding:32px 40px}
+.wf-tag{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--acc);margin-bottom:8px}
+.wf-title{font-family:'DM Serif Display',serif;font-size:20px;color:var(--ink);margin-bottom:10px}
+.wf-desc{font-size:13px;color:var(--m2);line-height:1.8;max-width:600px}
+.wf-chips{margin-top:14px;display:flex;gap:8px;flex-wrap:wrap}
+.wf-chip{font-size:9px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border:1px solid var(--b2);color:var(--dim)}
+
+/* FEATURES */
+.features-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.feat-card{background:var(--bg);padding:36px 28px;transition:background .2s}
+.feat-card:hover{background:var(--s1)}
+.fc-icon{font-size:28px;margin-bottom:18px}
+.fc-name{font-size:8px;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:var(--acc);margin-bottom:10px}
+.fc-title{font-family:'DM Serif Display',serif;font-size:17px;color:var(--ink);margin-bottom:12px;line-height:1.3}
+.fc-desc{font-size:12px;color:var(--m2);line-height:1.8}
+
+/* STATS */
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--b1);border:1px solid var(--b1)}
+.stat-card{background:var(--bg);padding:40px 32px;text-align:center;transition:background .2s}
+.stat-card:hover{background:var(--s1)}
+.sc-n{font-family:'DM Serif Display',serif;font-size:52px;color:var(--acc);line-height:1;margin-bottom:8px}
+.sc-l{font-size:8px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);line-height:1.5}
+
+/* TESTIMONIAL */
+.testimonial-block{border:1px solid var(--acb);background:var(--acm);padding:52px 60px;position:relative;overflow:hidden}
+.tb-quote{font-family:'DM Serif Display',serif;font-size:clamp(16px,2.2vw,24px);color:var(--ink);line-height:1.6;margin-bottom:28px;font-style:italic;position:relative;z-index:1}
+.tb-quote::before{content:'\201C';font-size:120px;color:rgba(124,82,212,.08);position:absolute;top:-20px;left:-10px;line-height:1;font-style:normal;z-index:0;font-family:'DM Serif Display',serif}
+.tb-author{display:flex;align-items:center;gap:16px;position:relative;z-index:1}
+.tb-avatar{width:48px;height:48px;background:var(--acd);border:1px solid var(--acb);display:flex;align-items:center;justify-content:center;font-family:'DM Serif Display',serif;font-size:18px;color:var(--acc)}
+.tb-name{font-size:13px;font-weight:600;color:var(--ink)}
+.tb-role{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.tb-result{margin-left:auto;text-align:right}
+.tb-r-n{font-family:'DM Serif Display',serif;font-size:36px;color:var(--acc)}
+.tb-r-l{font-size:8px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}
+
+/* COMPLIANCE BAND */
+.compliance-band{background:var(--s2);border:1px solid var(--b2);padding:28px 40px;display:flex;align-items:center;gap:40px;flex-wrap:wrap;margin:0 0 0 0}
+.cb-title{font-size:9px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);flex-shrink:0}
+.cb-items{display:flex;gap:20px;flex-wrap:wrap}
+.cb-item{display:flex;align-items:center;gap:8px;font-size:11px;color:var(--m2)}
+.cb-item::before{content:'✓';color:var(--acc);font-weight:700}
+
+/* FAQ */
+.faq-list{border:1px solid var(--b1)}
+.faq-item{border-bottom:1px solid var(--b1)}.faq-item:last-child{border-bottom:none}
+.faq-q{padding:20px 24px;font-size:14px;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:flex-start;gap:20px;transition:background .15s;line-height:1.5}
+.faq-q:hover{background:var(--s1)}.faq-q span{color:var(--acc);font-size:20px;font-weight:300;flex-shrink:0;line-height:1}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .35s ease;padding:0 24px}
+.faq-item.open .faq-a{max-height:500px;padding:0 24px 20px}
+.faq-a p{font-size:13px;color:var(--m2);line-height:1.85;margin:0}
+
+/* PRICING */
+.pricing-section{padding:100px 60px;text-align:center;position:relative;overflow:hidden}
+.pricing-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 70% at 50% 50%,rgba(124,82,212,.05),transparent 70%);pointer-events:none}
+.ps-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);border:1px solid var(--acb);background:var(--acm);padding:5px 16px;margin-bottom:24px}
+.ps-h{font-family:'DM Serif Display',serif;font-size:clamp(28px,4vw,52px);color:var(--ink);margin-bottom:16px;letter-spacing:-.5px}
+.ps-sub{font-size:14px;color:var(--m2);max-width:480px;margin:0 auto 44px;line-height:1.85}
+.price-card{display:inline-block;background:var(--s1);border:1px solid var(--acb);padding:52px 64px;text-align:center;position:relative;z-index:1}
+.pc-dept{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+.pc-price{font-family:'DM Serif Display',serif;font-size:72px;color:var(--ink);line-height:1;margin-bottom:6px}
+.pc-period{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:32px}
+.pc-features-list{list-style:none;text-align:left;margin-bottom:36px;display:flex;flex-direction:column;gap:0}
+.pc-features-list li{padding:10px 0;border-bottom:1px solid var(--b1);font-size:13px;color:var(--m2);display:flex;align-items:flex-start;gap:10px;line-height:1.6}
+.pc-features-list li:last-child{border-bottom:none}
+.pc-features-list li::before{content:'✓';color:var(--acc);font-weight:700;flex-shrink:0;margin-top:1px}
+.pc-cta{background:var(--acc);color:#fff;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px 40px;display:block;transition:opacity .2s}.pc-cta:hover{opacity:.85}
+.pc-note{font-size:9px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);margin-top:16px}
+.also-bundle{margin-top:28px;padding:20px 24px;border:1px solid var(--b2);display:inline-flex;align-items:center;gap:16px;background:var(--s2)}
+.ab-text{font-size:12px;color:var(--m2)}.ab-text strong{color:var(--ink)}
+.ab-link{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);white-space:nowrap}
+
+footer{padding:52px 60px;border-top:1px solid var(--b1);display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:40px}
+.fl-brand{font-family:'DM Serif Display',serif;font-size:24px;color:var(--green)}
+.fl-sub{font-size:9px;letter-spacing:2.5px;text-transform:uppercase;color:var(--dim);margin-top:4px}
+.fl-links{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 40px}
+.fl-links a{font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim);transition:color .2s}.fl-links a:hover{color:var(--green)}
+
+@media(max-width:900px){
+  .hero{grid-template-columns:1fr;min-height:auto}.hero-right{display:none}.hero-left{padding:60px 30px}
+  .section{padding:60px 24px}.features-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-section{padding:60px 24px}.price-card{padding:36px 28px;width:100%}
+  footer{padding:36px 24px;flex-direction:column}.fl-links{grid-template-columns:1fr}
+  .testimonial-block{padding:36px 28px}.tb-result{display:none}
+  .compliance-band{padding:20px 24px;flex-direction:column;gap:20px}
+}
+
+/* ── DEPLOY FORM ── */
+.df-trigger{position:relative;overflow:hidden;cursor:pointer;transition:opacity .2s}
+.df-trigger:hover{opacity:.85}
+.df-trigger::after{content:'';position:absolute;inset:0;background:rgba(255,255,255,.07);opacity:0;transition:opacity .2s}
+.df-trigger:hover::after{opacity:1}
+
+.deploy-form-wrap{max-height:0;overflow:hidden;transition:max-height .7s cubic-bezier(.16,1,.3,1),opacity .4s ease;opacity:0;margin-top:0}
+.deploy-form-wrap.open{max-height:900px;opacity:1;margin-top:24px}
+
+.deploy-form{background:var(--s1);border:1px solid var(--acb);padding:40px;position:relative;text-align:left;max-width:520px;margin:0 auto}
+.deploy-form::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--acc)}
+
+.df-header{margin-bottom:28px}
+.df-header-tag{font-size:8px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:6px}
+.df-header-title{font-family:'DM Serif Display',serif;font-size:22px;color:var(--ink);line-height:1.3}
+
+.df-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.df-field{position:relative;grid-column:auto}
+.df-field.full{grid-column:1/-1}
+.df-field label{display:block;font-size:9px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:6px;transition:color .2s}
+.df-field:focus-within label{color:var(--acc)}
+.df-field input,.df-field select,.df-field textarea{
+  width:100%;background:var(--bg);border:1px solid var(--b3);color:var(--ink);
+  font-family:'DM Sans',sans-serif;font-size:13px;padding:12px 14px;
+  outline:none;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none
+}
+.df-field input::placeholder,.df-field textarea::placeholder{color:var(--m1)}
+.df-field input:focus,.df-field select:focus,.df-field textarea:focus{
+  border-color:var(--acc);box-shadow:0 0 0 3px var(--acm)
+}
+.df-field select{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%235c5a55'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:36px;cursor:pointer}
+.df-field select option{background:var(--s2)}
+
+.df-submit{width:100%;background:var(--acc);color:#fff;font-family:'DM Sans',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;padding:16px;border:none;cursor:pointer;margin-top:6px;position:relative;overflow:hidden;transition:opacity .2s}
+.df-submit:hover{opacity:.85}
+.df-submit .btn-text{transition:opacity .3s,transform .3s;display:block}
+.df-submit .btn-loader{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity .3s}
+.df-submit.loading .btn-text{opacity:0;transform:translateY(-8px)}
+.df-submit.loading .btn-loader{opacity:1}
+.df-loader-dot{width:6px;height:6px;border-radius:50%;background:#fff;margin:0 3px;animation:df-bounce .6s ease-in-out infinite}
+.df-loader-dot:nth-child(2){animation-delay:.1s}
+.df-loader-dot:nth-child(3){animation-delay:.2s}
+@keyframes df-bounce{0%,80%,100%{transform:translateY(0)}40%{transform:translateY(-8px)}}
+
+.df-success{display:none;flex-direction:column;align-items:center;text-align:center;padding:32px 0}
+.df-success-icon{width:48px;height:48px;border-radius:50%;border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;margin-bottom:16px;animation:df-pop .4s cubic-bezier(.34,1.56,.64,1)}
+@keyframes df-pop{0%{transform:scale(0)}100%{transform:scale(1)}}
+.df-success-title{font-family:'DM Serif Display',serif;font-size:20px;margin-bottom:8px}
+.df-success-sub{font-size:13px;color:var(--m2)}
+
+.df-note{font-size:10px;color:var(--dim);text-align:center;margin-top:16px;letter-spacing:.5px}
+
+/* Scan-line animation on open */
+@keyframes df-scan{0%{background-position:0 -100%}100%{background-position:0 200%}}
+.deploy-form-wrap.open .deploy-form::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to bottom,transparent 40%,rgba(var(--acc-rgb),.04) 50%,transparent 60%);
+  background-size:100% 200%;animation:df-scan 2s ease-out 1;
+}
+
+
+/* ── MOBILE NAV ── */
+.nav-hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;padding:0 20px;cursor:pointer;border-left:1px solid var(--b1);height:100%;background:none;border-top:none;border-right:none;border-bottom:none;margin-left:auto}
+.nav-hamburger span{display:block;width:22px;height:2px;background:var(--ink);transition:transform .3s,opacity .3s}
+.nav-hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-hamburger.open span:nth-child(2){opacity:0}
+.nav-hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-nav-drawer{display:none;flex-direction:column;background:rgba(6,6,8,.98);border-bottom:1px solid var(--b1);padding:0;max-height:0;overflow:hidden;transition:max-height .4s cubic-bezier(.16,1,.3,1);position:sticky;top:var(--nav-h);z-index:499}
+.mobile-nav-drawer.open{max-height:400px}
+.mobile-nav-drawer a{display:flex;align-items:center;padding:14px 24px;font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--m2);border-bottom:1px solid var(--b1);transition:color .2s,background .2s}
+.mobile-nav-drawer a:hover,.mobile-nav-drawer a.here{color:var(--ink);background:var(--s1)}
+.mobile-nav-drawer a:last-child{border-bottom:none;background:var(--acc);color:#fff;justify-content:center}
+@media(max-width:768px){
+  .nl,.n-cta{display:none!important}
+  .nav-hamburger{display:flex}
+  .mobile-nav-drawer{display:flex}
+  .nb{min-width:unset}
+}
+
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr!important;min-height:unset!important}
+  .hero-left{padding:48px 24px!important;border-right:none!important;border-bottom:1px solid var(--b1)}
+  .hero-right{padding:32px 24px!important}
+  .hm-grid{grid-template-columns:1fr 1fr!important}
+  section,.section{padding:60px 20px!important}
+  .feat-grid,.steps-grid,.stat-grid,.how-grid,.case-grid{grid-template-columns:1fr!important}
+  .feat-card,.step-card,.stat-card,.case-card{width:100%!important}
+  .compare-grid,.tb-grid,.wf-grid{grid-template-columns:1fr!important}
+  .df-grid{grid-template-columns:1fr!important}
+  .deploy-form{padding:24px!important}
+  .also-bundle{flex-direction:column!important;gap:12px!important;text-align:center}
+  .pricing-section{padding:60px 20px!important}
+  .price-card{padding:28px 20px!important;width:100%!important}
+  h1,.ps-h{font-size:clamp(28px,8vw,48px)!important}
+  .h1-big{font-size:clamp(30px,9vw,52px)!important}
+  .tick-wrap{display:none}
+  .n-cta{display:none!important}
+  footer{padding:32px 20px!important;flex-direction:column!important;gap:20px!important}
+  .fl-links{grid-template-columns:1fr 1fr!important;gap:12px!important}
+}
+@media(max-width:480px){
+  .hm-grid{grid-template-columns:1fr!important}
+  .cta-btns{flex-direction:column!important}
+  .hero-ctas{flex-direction:column!important;align-items:stretch!important}
+  .hero-ctas a{text-align:center!important}
+}
+
+/* ── Hamburger drawer fix: always flex, hidden via max-height ── */
+@media(max-width:768px){
+  .mobile-nav-drawer{display:flex!important;pointer-events:none}
+  .mobile-nav-drawer.open{pointer-events:auto}
+  .blog-mobile-drawer{display:flex!important;pointer-events:none}
+  .blog-mobile-drawer.open{pointer-events:auto}
+}
+</style>
+</head>
+<body>
+<div id="pb"></div>
+<nav id="nav">
+  <a href="index.html" class="nb"><span class="nb-n">MAMA</span><span class="nb-s">AI Department</span></a>
+  <div class="nl">
+    <a href="index.html">Home</a>
+    <a href="social.html">Social</a>
+    <a href="ads.html">Ads</a>
+    <a href="accounts.html" class="here">Accounts</a>
+    <a href="content.html">Content</a>
+    <a href="blog.html">Blog</a>
+    <a href="#pricing">Contact</a>
+  </div>
+  <div class="n-cta"><a href="#pricing">Deploy · ₹14,999 →</a></div>
+  <button class="nav-hamburger" id="navHamburger" type="button" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+<div class="mobile-nav-drawer" id="mobileNavDrawer">
+  <a href="index.html">Home</a>
+  <a href="social.html">Social</a>
+  <a href="ads.html">Ads</a>
+  <a href="accounts.html" class="here">Accounts</a>
+  <a href="content.html">Content</a>
+  <a href="blog.html">Blog</a>
+  <a href="#pricing">Contact</a>
+  <a href="#pricing">Deploy · ₹14,999 →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div><div class="hero-grid"></div>
+  <div class="hero-left">
+    <div class="h-emp">
+      <div class="h-dot"></div>
+      <span class="h-badge">EMP-003 · Active</span>
+      <span class="h-num">Accounts Executive</span>
+    </div>
+    <h1>8 Hours of GST Invoicing,<br>Done in <em>4 Minutes.</em></h1>
+    <p class="hero-sub">MAMA's AI Accounts Executive reads your Google Sheet, generates GST-compliant PDFs, emails every client, and logs every transaction — processing 60–80 invoices before your team has had their first cup of chai.</p>
+    <div class="hero-actions">
+      <a href="#pricing" class="btn-p">Deploy Accounts Executive · ₹14,999 →</a>
+      <a href="#workflow" class="btn-g">See the 5-Step Process</a>
+    </div>
+    <div class="hero-meta">
+      <div class="hm-item"><span class="hm-n">4min</span><span class="hm-l">Daily Processing</span></div>
+      <div class="hm-item"><span class="hm-n">60–80</span><span class="hm-l">Invoices / Day</span></div>
+      <div class="hm-item"><span class="hm-n">0</span><span class="hm-l">Data Entry Errors</span></div>
+      <div class="hm-item"><span class="hm-n">₹0</span><span class="hm-l">Monthly Fee</span></div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="invoice-widget">
+      <div class="iw-card">
+        <div class="iw-header">
+          <span class="iw-title">Today's Invoice Run</span>
+          <span class="iw-status">Processing</span>
+        </div>
+        <div class="iw-progress">
+          <div class="iw-prog-label">Invoices Processed <span>47 / 68</span></div>
+          <div class="iw-bar"><div class="iw-bar-fill"></div></div>
+        </div>
+        <div class="iw-log">
+          <div class="iw-row">
+            <div class="iw-check">✓</div>
+            <div class="iw-client">Ravi Textiles Pvt Ltd</div>
+            <div class="iw-type b2b">B2B</div>
+            <div class="iw-amount">₹44,800</div>
+          </div>
+          <div class="iw-row">
+            <div class="iw-check">✓</div>
+            <div class="iw-client">Meena Stores — Chennai</div>
+            <div class="iw-type b2c">B2C</div>
+            <div class="iw-amount">₹12,390</div>
+          </div>
+          <div class="iw-row">
+            <div class="iw-check">✓</div>
+            <div class="iw-client">Kumar Distributors</div>
+            <div class="iw-type b2b">B2B</div>
+            <div class="iw-amount">₹1,02,450</div>
+          </div>
+          <div class="iw-row">
+            <div class="iw-check" style="background:var(--acm);animation:blink 1.2s infinite">→</div>
+            <div class="iw-client">Apex Pharma Ltd</div>
+            <div class="iw-type b2b">B2B</div>
+            <div class="iw-amount" style="color:var(--dim)">—</div>
+          </div>
+        </div>
+        <div class="iw-footer">
+          <span class="iw-f-label">Elapsed Time</span>
+          <span class="iw-f-time">2m 34s</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker">
+  <div class="ticker-inner">
+    <span class="tick-item"><span class="tick-dot"></span>Reads your Google Sheet — no format change required from you</span>
+    <span class="tick-item"><span class="tick-dot"></span>GST-compliant PDFs: B2B · B2C · Export · Credit Notes <span>+ IRN/e-invoicing</span></span>
+    <span class="tick-item"><span class="tick-dot"></span>Emails each client with personalised subject line and attached PDF</span>
+    <span class="tick-item"><span class="tick-dot"></span>Logs every transaction back to your master Google Sheet automatically</span>
+    <span class="tick-item"><span class="tick-dot"></span>Flags exceptions — missing GSTIN, duplicates — for human review</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>60–80 invoices in under 4 minutes</span> — every business day</span>
+    <span class="tick-item"><span class="tick-dot"></span>Reads your Google Sheet — no format change required from you</span>
+    <span class="tick-item"><span class="tick-dot"></span>GST-compliant PDFs: B2B · B2C · Export · Credit Notes <span>+ IRN/e-invoicing</span></span>
+    <span class="tick-item"><span class="tick-dot"></span>Emails each client with personalised subject line and attached PDF</span>
+    <span class="tick-item"><span class="tick-dot"></span>Logs every transaction back to your master Google Sheet automatically</span>
+    <span class="tick-item"><span class="tick-dot"></span>Flags exceptions — missing GSTIN, duplicates — for human review</span>
+    <span class="tick-item"><span class="tick-dot"></span><span>60–80 invoices in under 4 minutes</span> — every business day</span>
+  </div>
+</div>
+
+<!-- WORKFLOW -->
+<section class="section" id="workflow">
+  <div class="section-header">
+    <div class="section-label">The 5-Step Daily Cycle</div>
+    <h2 class="section-h">Everything That Happens<br>Every Morning Without You</h2>
+    <p class="section-sub">This is the exact workflow MAMA's Accounts Executive runs, daily, on every business day — without exception, without error, without any input from your team.</p>
+  </div>
+  <div class="workflow-5">
+    <div class="wf-step">
+      <div class="wf-left"><span class="wf-n">01</span><div class="wf-ln"></div></div>
+      <div class="wf-right">
+        <div class="wf-tag">Read</div>
+        <div class="wf-title">Reads Your Google Sheet</div>
+        <p class="wf-desc">MAMA's AI maps your existing spreadsheet structure during deployment — client name, address, GSTIN, line items, quantities, rates. You do not need to change your format. The AI adapts to your process, not the other way around. New rows added by your team are detected and processed automatically.</p>
+        <div class="wf-chips"><span class="wf-chip">Any Column Layout</span><span class="wf-chip">Auto Row Detection</span><span class="wf-chip">Multi-Sheet Support</span></div>
+      </div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-left"><span class="wf-n">02</span><div class="wf-ln"></div></div>
+      <div class="wf-right">
+        <div class="wf-tag">Generate</div>
+        <div class="wf-title">Generates GST-Compliant PDF Invoices</div>
+        <p class="wf-desc">Each invoice is generated with the correct CGST/SGST split for intra-state transactions or IGST for inter-state, your brand letterhead, logo, invoice number in sequence, payment terms, HSN codes, and all fields required by GSTN. For businesses above the e-invoicing threshold, IRN numbers and QR codes are generated via IRP portal integration.</p>
+        <div class="wf-chips"><span class="wf-chip">CGST/SGST/IGST</span><span class="wf-chip">HSN Codes</span><span class="wf-chip">IRN/e-Invoice</span><span class="wf-chip">Your Letterhead</span></div>
+      </div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-left"><span class="wf-n">03</span><div class="wf-ln"></div></div>
+      <div class="wf-right">
+        <div class="wf-tag">Send</div>
+        <div class="wf-title">Emails Each Invoice to the Right Client</div>
+        <p class="wf-desc">Each invoice is emailed to its client with a personalised subject line, professional body copy, and the PDF attached. 60–80 unique, personalised emails go out autonomously in minutes. No mail merge errors. No invoice sent to the wrong client. Each email uses your business email address and signature.</p>
+        <div class="wf-chips"><span class="wf-chip">Personalised Subject</span><span class="wf-chip">Your Email Address</span><span class="wf-chip">CC/BCC Control</span></div>
+      </div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-left"><span class="wf-n">04</span><div class="wf-ln"></div></div>
+      <div class="wf-right">
+        <div class="wf-tag">Log</div>
+        <div class="wf-title">Records Every Transaction to Master Sheet</div>
+        <p class="wf-desc">Invoice number, client name, taxable value, CGST, SGST/IGST, total amount, email delivery status, and date — all logged back into your master tracking sheet automatically. Your accounts record is always complete and current without any manual data entry.</p>
+        <div class="wf-chips"><span class="wf-chip">Full GST Ledger</span><span class="wf-chip">Delivery Status</span><span class="wf-chip">Tally CSV Export</span></div>
+      </div>
+    </div>
+    <div class="wf-step">
+      <div class="wf-left"><span class="wf-n">05</span><div class="wf-ln"></div></div>
+      <div class="wf-right">
+        <div class="wf-tag">Flag</div>
+        <div class="wf-title">Flags Exceptions for Human Review</div>
+        <p class="wf-desc">Missing GSTINs, incomplete addresses, unusual line item values, duplicate invoice numbers, or client email bounces — flagged in a daily exceptions report rather than silently processed. Human oversight is preserved exactly where it should be: on the edge cases, not the routine work.</p>
+        <div class="wf-chips"><span class="wf-chip">Missing GSTIN Alert</span><span class="wf-chip">Duplicate Detection</span><span class="wf-chip">Bounce Notification</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE BAND -->
+<section class="section dark">
+  <div class="section-header" style="margin-bottom:32px">
+    <div class="section-label">GST Compliance</div>
+    <h2 class="section-h">Every Invoice Type Covered.<br>Always Current.</h2>
+  </div>
+  <div class="compliance-band">
+    <div class="cb-title">Supported Invoice Types</div>
+    <div class="cb-items">
+      <div class="cb-item">Tax Invoice (B2B)</div>
+      <div class="cb-item">Tax Invoice (B2C)</div>
+      <div class="cb-item">Export Invoice</div>
+      <div class="cb-item">Bill of Supply</div>
+      <div class="cb-item">Credit Note</div>
+      <div class="cb-item">Debit Note</div>
+      <div class="cb-item">Advance Receipt Voucher</div>
+      <div class="cb-item">e-Invoice + IRN (IRP)</div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="section">
+  <div class="section-header">
+    <div class="section-label">Beyond Invoicing</div>
+    <h2 class="section-h">Everything the AI Accounts<br>Executive Handles for You</h2>
+  </div>
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="fc-icon">📊</div>
+      <div class="fc-name">Integrations</div>
+      <div class="fc-title">Works With Your Existing Stack</div>
+      <div class="fc-desc">Compatible with Tally ERP 9, Tally Prime, Zoho Books, and QuickBooks. Daily CSV exports formatted for import into each platform. Full API integration with Tally available as a deployment option at no extra cost.</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-icon">🔔</div>
+      <div class="fc-name">Receivables</div>
+      <div class="fc-title">Payment Follow-Up, Automated</div>
+      <div class="fc-desc">Configurable payment reminder emails — polite follow-up at 7 days overdue, firmer reminder at 14 days, escalation notice at 30 days. All sent from your email address, all templated to your tone, all logged automatically.</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-icon">📋</div>
+      <div class="fc-name">Reports</div>
+      <div class="fc-title">GSTR-Ready Monthly Summary</div>
+      <div class="fc-desc">End-of-month GST summary report generated automatically: B2B taxable value, B2C breakdown, tax collected by rate slab — all in the format your CA needs for GSTR-1 and GSTR-3B filing. Reduces CA reconciliation time by 60–80%.</div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="section dark">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="sc-n">4min</div><div class="sc-l">To process 60–80 invoices — every business day</div></div>
+    <div class="stat-card"><div class="sc-n">0</div><div class="sc-l">Data entry errors — AI reads directly from your sheet</div></div>
+    <div class="stat-card"><div class="sc-n">₹18K</div><div class="sc-l">Saved annually in CA penalty fees — real client result</div></div>
+    <div class="stat-card"><div class="sc-n">48h</div><div class="sc-l">From payment to first automated invoice run</div></div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="section">
+  <div class="testimonial-block">
+    <p class="tb-quote">We were filing GST returns with errors every quarter because of manual entry mistakes. After MAMA's Accounts Executive, our last three quarters have been completely error-free. The CA reconciliation bill alone dropped by ₹18,000 a year.</p>
+    <div class="tb-author">
+      <div class="tb-avatar">A</div>
+      <div>
+        <div class="tb-name">Anand Joshi</div>
+        <div class="tb-role">Operations Head · Manufacturing SME · Pune</div>
+      </div>
+      <div class="tb-result">
+        <div class="tb-r-n">₹0</div>
+        <div class="tb-r-l">GST filing errors in 3 quarters</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section dark" id="faq">
+  <div class="section-header">
+    <div class="section-label">Common Questions</div>
+    <h2 class="section-h">Everything You Should Ask<br>Before Automating Your Invoicing</h2>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Do I need to change our existing Google Sheet format for MAMA to work? <span>+</span></div>
+      <div class="faq-a"><p>No. During deployment, MAMA maps your current column structure — whatever column names and order you currently use. Your team continues entering data exactly as they do today. The AI adapts to your workflow, not the other way around. Changes to your sheet structure after deployment are handled by MAMA's team within 24 hours at no additional cost.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What happens if a GSTIN is wrong or missing in our sheet? <span>+</span></div>
+      <div class="faq-a"><p>Missing or potentially invalid GSTINs are flagged in the daily exceptions report rather than silently processed. The AI runs GSTIN validation against the GSTN database and flags any entries that don't return a valid match. Your team corrects the entry in the sheet, and the corrected invoice is processed in the next run — or on-demand if urgent.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Can MAMA handle e-invoicing (IRN/QR code) for our business? <span>+</span></div>
+      <div class="faq-a"><p>Yes. For businesses above the e-invoicing threshold turnover (currently ₹5 crore annual aggregate turnover for FY 2025–26), MAMA integrates with the Invoice Registration Portal (IRP) via the GST system's API. IRN numbers are generated and QR codes are embedded in each invoice automatically. This is configured during deployment for applicable businesses at no additional cost.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">Does MAMA work alongside our existing Tally or Zoho Books setup? <span>+</span></div>
+      <div class="faq-a"><p>Yes. MAMA exports a daily CSV of all processed invoices formatted for direct import into Tally ERP 9, Tally Prime, Zoho Books, or QuickBooks. Full API integration with Tally is also available as part of the deployment — transactions are pushed directly to Tally without a manual import step. Indicate your accounting software during onboarding and MAMA's team configures the appropriate export format.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">What about credit notes, returns, or amended invoices? <span>+</span></div>
+      <div class="faq-a"><p>Standard credit note generation is handled automatically — enter the credit note details in a designated sheet tab and MAMA generates, numbers, and emails the credit note following the same workflow as regular invoices. Complex amendments requiring human judgement — disputed partial credits, renegotiated terms — are flagged for manual review. The AI is conservative: when in doubt, it flags rather than assumes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="pricing-section" id="pricing">
+  <div class="ps-eyebrow"><span class="h-dot"></span>One-Time Deployment</div>
+  <h2 class="ps-h">Deploy Your AI<br>Accounts Executive Today</h2>
+  <p class="ps-sub">60–80 invoices. Processed, emailed, logged, done — in under 4 minutes. Every business day. Forever.</p>
+  <div class="price-card">
+    <div class="pc-dept">EMP-003 · Accounts Executive</div>
+    <div class="pc-price">₹14,999</div>
+    <div class="pc-period">One-Time · No Monthly Fee · Runs Every Business Day</div>
+    <ul class="pc-features-list">
+      <li>Daily invoice generation from your Google Sheet</li>
+      <li>GST-compliant PDFs — all invoice types supported</li>
+      <li>Personalised client emails with PDF attachment</li>
+      <li>Auto-logging back to your master tracking sheet</li>
+      <li>Exception flagging — GSTIN errors, duplicates, bounces</li>
+      <li>e-Invoicing / IRN integration (where applicable)</li>
+      <li>Monthly GSTR-ready summary report</li>
+      <li>Tally / Zoho Books export — included</li>
+      <li>Payment reminder automation (7, 14, 30 day)</li>
+      <li>48-hour deployment from payment</li>
+    </ul>
+    <button type="button" id="deployTrigger" class="pc-cta df-trigger">Deploy Now · ₹14,999 →</button>
+<div class="deploy-form-wrap" id="deployFormWrap">
+  <div class="deploy-form">
+    <div class="df-header">
+      <div class="df-header-tag">EMP-003 · Accounts Executive · Client Intake</div>
+      <div class="df-header-title">Tell us about your business<br>and we'll deploy in 48 hrs.</div>
+    </div>
+    <form id="deployForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      <input type="hidden" name="_subject" value="New MAMA Deploy Request — Deploy AI Accounts Executive">
+      <input type="hidden" name="_next" value="">
+      <div class="df-grid">
+        <div class="df-field">
+          <label>Your Name</label>
+          <input type="text" name="name" placeholder="Ravi Kumar" required>
+        </div>
+        <div class="df-field">
+          <label>Phone Number</label>
+          <input type="tel" name="phone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="df-field full">
+          <label>Business / Brand Name</label>
+          <input type="text" name="business" placeholder="Your business name" required>
+        </div>
+        <div class="df-field full">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@business.com" required>
+        </div>
+        <div class="df-field full">
+          <label>Accounting software you use?</label>
+          <input type="text" name="accounting_software" placeholder="e.g. Tally, Zoho Books, Excel…">
+        </div>
+        <div class="df-field full">
+          <label>Anything else we should know?</label>
+          <input type="text" name="notes" placeholder="Optional notes…">
+        </div>
+      </div>
+      <div class="df-success" id="dfSuccess">
+        <div class="df-success-icon">
+          <svg width="20" height="20" fill="none" viewBox="0 0 20 20"><path d="M4 10l4 4 8-8" stroke="var(--acc)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <div class="df-success-title">You're on the list.</div>
+        <div class="df-success-sub">Our team will reach out within 24 hours to begin deployment.</div>
+      </div>
+      <button type="submit" class="df-submit" id="dfSubmit">
+        <span class="btn-text">Submit & Deploy in 48 Hours →</span>
+        <span class="btn-loader"><span class="df-loader-dot"></span><span class="df-loader-dot"></span><span class="df-loader-dot"></span></span>
+      </button>
+    </form>
+    <div class="df-note">🔒 Your data is safe. We never spam or sell your details.</div>
+  </div>
+</div>
+    <p class="pc-note">Deployed in 48 Hours · Zero Errors · Runs Indefinitely</p>
+  </div>
+  <div class="also-bundle">
+    <p class="ab-text"><strong>Need all 4 departments?</strong> Get Social + Ads + Accounts + Content for</p>
+    <a href="https://getmama.online" class="ab-link">₹44,999 — Full Suite →</a>
+  </div>
+</section>
+
+<footer>
+  <div><div class="fl-brand">MAMA</div><div class="fl-sub">AI Department · getmama.online</div></div>
+  <div class="fl-links">
+    <a href="social.html">Social Manager</a>
+    <a href="ads.html">Ads Manager</a>
+    <a href="accounts.html">Accounts Executive</a>
+    <a href="content.html">Content Writer</a>
+    <a href="blog.html">Blog</a>
+    <a href="https://getmama.online">Get MAMA</a>
+  </div>
+</footer>
+<script>
+window.addEventListener('scroll',()=>{const t=document.body.scrollHeight-window.innerHeight;document.getElementById('pb').style.width=(t>0?(window.scrollY/t)*100:0)+'%';});
+function toggleFaq(el){const item=el.closest('.faq-item');const open=item.classList.contains('open');document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));if(!open)item.classList.add('open');}
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.style.opacity='1';e.target.style.transform='none';obs.unobserve(e.target)}});},{threshold:.1});
+document.querySelectorAll('.stat-card,.feat-card,.wf-step').forEach(el=>{el.style.opacity='0';el.style.transform='translateY(20px)';el.style.transition='opacity .5s ease, transform .5s ease';obs.observe(el);});
+
+// Deploy form reveal
+(function(){
+  var trigger=document.getElementById('deployTrigger');
+  var wrap=document.getElementById('deployFormWrap');
+  if(trigger && wrap){
+    trigger.addEventListener('click',function(e){
+      e.preventDefault();
+      wrap.classList.toggle('open');
+      trigger.textContent=wrap.classList.contains('open')?'Hide Form ↑':'Deploy Now · ₹14,999 →';
+      if(wrap.classList.contains('open')){
+        setTimeout(function(){wrap.scrollIntoView({behavior:'smooth',block:'center'});},100);
+      }
+    });
+  }
+  // Form submit
+  var form=document.getElementById('deployForm');
+  var btn=document.getElementById('dfSubmit');
+  var success=document.getElementById('dfSuccess');
+  if(form){
+    form.addEventListener('submit',function(e){
+      e.preventDefault();
+      btn.classList.add('loading');
+      var data=new FormData(form);
+      fetch(form.action,{method:'POST',body:data,headers:{'Accept':'application/json'}})
+        .then(function(r){
+          btn.classList.remove('loading');
+          if(r.ok){
+            form.querySelectorAll('.df-grid,.df-note').forEach(function(el){el.style.display='none';});
+            btn.style.display='none';
+            success.style.display='flex';
+          } else {
+            btn.textContent='Error — Try Again';
+            btn.classList.remove('loading');
+          }
+        })
+        .catch(function(){
+          btn.classList.remove('loading');
+          btn.textContent='Error — Try Again';
+        });
+    });
+  }
+})();
+
+</script>
+<script>
+// ── Mobile hamburger ──
+(function(){
+  var btn = document.getElementById('navHamburger');
+  var drawer = document.getElementById('mobileNavDrawer');
+  if (!btn || !drawer) return;
+  btn.addEventListener('click', function(e){
+    e.stopPropagation();
+    var open = drawer.classList.toggle('open');
+    btn.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open);
+  });
+  // Close on any drawer link tap
+  drawer.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    });
+  });
+  // Close on outside tap
+  document.addEventListener('click', function(e){
+    if (!btn.contains(e.target) && !drawer.contains(e.target)){
+      drawer.classList.remove('open');
+      btn.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
+</body>
+</html>
